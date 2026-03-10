@@ -934,9 +934,7 @@ def run(arguments, content, options, state_machine, state, lineno):
         if any([re.match(pattern, output_base) for pattern in
                 config.plot_exclude_patterns]):
             results = [(code, [])]
-            print(f"skipping {output_base}")
         else:
-            print(f"not skipping {output_base}")
             results = render_figures(code=code,
                                      code_path=source_file_name,
                                      output_dir=build_dir,
