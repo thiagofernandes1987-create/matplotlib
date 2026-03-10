@@ -162,6 +162,11 @@ plot_srcset
     The plot_srcset option is incompatible with *singlehtml* builds, and an
     error will be raised.
 
+plot_exclude_patterns
+    List of regex patterns to check against to selectively skip plot
+    directives. If any pattern matches the name of the file containing the
+    plot directive, then that plot directive will be skipped.
+
 Notes on how it works
 ---------------------
 
@@ -323,6 +328,7 @@ def setup(app):
     app.add_config_value('plot_working_directory', None, True)
     app.add_config_value('plot_template', None, True)
     app.add_config_value('plot_srcset', [], True)
+    app.add_config_value('plot_exclude_patterns', [], True)
     app.connect('doctree-read', mark_plot_labels)
     app.add_css_file('plot_directive.css')
     app.connect('build-finished', _copy_css_file)
@@ -925,16 +931,22 @@ def run(arguments, content, options, state_machine, state, lineno):
 
     # make figures
     try:
-        results = render_figures(code=code,
-                                 code_path=source_file_name,
-                                 output_dir=build_dir,
-                                 output_base=output_base,
-                                 context=keep_context,
-                                 function_name=function_name,
-                                 config=config,
-                                 context_reset=context_opt == 'reset',
-                                 close_figs=context_opt == 'close-figs',
-                                 code_includes=source_file_includes)
+        if any([re.match(pattern, output_base) for pattern in
+                config.plot_exclude_patterns]):
+            results = [(code, [])]
+            print(f"skipping {output_base}")
+        else:
+            print(f"not skipping {output_base}")
+            results = render_figures(code=code,
+                                     code_path=source_file_name,
+                                     output_dir=build_dir,
+                                     output_base=output_base,
+                                     context=keep_context,
+                                     function_name=function_name,
+                                     config=config,
+                                     context_reset=context_opt == 'reset',
+                                     close_figs=context_opt == 'close-figs',
+                                     code_includes=source_file_includes)
         errors = []
     except PlotError as err:
         reporter = state.memo.reporter
