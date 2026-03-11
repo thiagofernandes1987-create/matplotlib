@@ -321,7 +321,6 @@ Some plots
     build_sphinx_html(tmp_path, doctree_dir, html_dir,
                       extra_args=extra_args)
 
-    print(list(img_dir.glob("*")))
     # default behavior and non-matching patterns mean all plots created. while script
     # matches the name of the rst file, it does not match the basename (which comes from
     # the name of the script containing the plotting function), and thus doesn't match
