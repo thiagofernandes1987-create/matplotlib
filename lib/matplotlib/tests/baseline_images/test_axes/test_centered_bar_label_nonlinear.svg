@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="432pt" viewBox="0 0 576 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="345.6pt" viewBox="0 0 460.8 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2025-10-03T02:47:29.756038</dc:date>
+    <dc:date>2026-03-13T01:21:02.030468</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1446+gbcd613644c.d20251003, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2077+g9090a93457, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -21,41 +21,41 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 432 
-L 576 432 
-L 576 0 
+   <path d="M 0 345.6 
+L 460.8 345.6 
+L 460.8 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M -111528 388.8 
-L 406.8 388.8 
-L 406.8 290.057143 
-L -111528 290.057143 
+    <path d="M -91809.540784 295.488 
+L 333.201422 295.488 
+L 333.201422 226.368 
+L -91809.540784 226.368 
 z
-" clip-path="url(#pe2e2378c9e)" style="fill: #0000ff; stroke: #000000; stroke-linejoin: miter"/>
+" clip-path="url(#p9c55ab2d00)" style="fill: #1f77b4"/>
    </g>
    <g id="patch_3">
-    <path d="M -111528 265.371429 
-L 484.805052 265.371429 
-L 484.805052 166.628571 
-L -111528 166.628571 
+    <path d="M -91809.540784 209.088 
+L 397.413798 209.088 
+L 397.413798 139.968 
+L -91809.540784 139.968 
 z
-" clip-path="url(#pe2e2378c9e)" style="fill: #0000ff; stroke: #000000; stroke-linejoin: miter"/>
+" clip-path="url(#p9c55ab2d00)" style="fill: #1f77b4"/>
    </g>
    <g id="patch_4">
-    <path d="M -111528 141.942857 
-L 501.112941 141.942857 
-L 501.112941 43.2 
-L -111528 43.2 
+    <path d="M -91809.540784 122.688 
+L 410.838163 122.688 
+L 410.838163 53.568 
+L -91809.540784 53.568 
 z
-" clip-path="url(#pe2e2378c9e)" style="fill: #0000ff; stroke: #000000; stroke-linejoin: miter"/>
+" clip-path="url(#p9c55ab2d00)" style="fill: #1f77b4"/>
    </g>
    <g id="text_1">
     <!-- 1000 -->
-    <g transform="translate(224.13 342.739821) scale(0.12 -0.12)">
+    <g transform="translate(182.675711 263.687375) scale(0.1 -0.1)">
      <defs>
       <path id="DejaVuSans-14" d="M 794 531 
 L 1825 531 
@@ -101,7 +101,7 @@ z
    </g>
    <g id="text_2">
     <!-- 5000 -->
-    <g transform="translate(263.132526 219.31125) scale(0.12 -0.12)">
+    <g transform="translate(214.781899 177.287375) scale(0.1 -0.1)">
      <defs>
       <path id="DejaVuSans-18" d="M 691 4666 
 L 3169 4666 
@@ -137,7 +137,7 @@ z
    </g>
    <g id="text_3">
     <!-- 7000 -->
-    <g transform="translate(271.286471 95.882679) scale(0.12 -0.12)">
+    <g transform="translate(221.494081 90.887375) scale(0.1 -0.1)">
      <defs>
       <path id="DejaVuSans-1a" d="M 525 4666 
 L 3525 4666 
@@ -159,8 +159,8 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pe2e2378c9e">
-   <rect x="72" y="43.2" width="446.4" height="345.6"/>
+  <clipPath id="p9c55ab2d00">
+   <rect x="57.6" y="41.472" width="357.12" height="266.112"/>
   </clipPath>
  </defs>
 </svg>
