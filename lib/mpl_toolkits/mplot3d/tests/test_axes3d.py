@@ -1,7 +1,6 @@
 import functools
 import itertools
 import platform
-import sys
 
 from packaging.version import parse as parse_version
 import pytest
@@ -116,8 +115,7 @@ def test_axes3d_repr():
         "title={'center': 'title'}, xlabel='x', ylabel='y', zlabel='z'>")
 
 
-@mpl3d_image_comparison(['axes3d_primary_views.png'], style='mpl20',
-                        tol=0.05 if sys.platform == "darwin" else 0)
+@mpl3d_image_comparison(['axes3d_primary_views.png'], style='mpl20')
 def test_axes3d_primary_views():
     # (elev, azim, roll)
     views = [(90, -90, 0),  # XY
@@ -647,8 +645,7 @@ def test_surface3d():
     fig.colorbar(surf, shrink=0.5, aspect=5)
 
 
-# TODO: tighten tolerance after baseline image is regenerated for text overhaul
-@image_comparison(['surface3d_label_offset_tick_position.png'], style='mpl20', tol=0.07)
+@image_comparison(['surface3d_label_offset_tick_position.png'], style='mpl20')
 def test_surface3d_label_offset_tick_position():
     ax = plt.figure().add_subplot(projection="3d")
 
@@ -743,8 +740,7 @@ def test_surface3d_masked_strides():
     ax.view_init(60, -45, 0)
 
 
-# TODO: tighten tolerance after baseline image is regenerated for text overhaul
-@mpl3d_image_comparison(['text3d.png'], remove_text=False, style='mpl20', tol=0.1)
+@mpl3d_image_comparison(['text3d.png'], remove_text=False, style='mpl20')
 def test_text3d():
     fig = plt.figure()
     ax = fig.add_subplot(projection='3d')
@@ -1123,9 +1119,7 @@ def test_poly3dCollection_autoscaling():
     assert np.allclose(ax.get_zlim3d(), (-0.0833333333333333, 4.083333333333333))
 
 
-# TODO: tighten tolerance after baseline image is regenerated for text overhaul
-@mpl3d_image_comparison(['axes3d_labelpad.png'],
-                        remove_text=False, style='mpl20', tol=0.06)
+@mpl3d_image_comparison(['axes3d_labelpad.png'], remove_text=False, style='mpl20')
 def test_axes3d_labelpad():
     fig = plt.figure()
     ax = fig.add_axes(Axes3D(fig))
@@ -1500,8 +1494,7 @@ class TestVoxels:
             assert voxels[coord], "faces returned for absent voxel"
             assert isinstance(poly, art3d.Poly3DCollection)
 
-    @mpl3d_image_comparison(['voxels-xyz.png'],
-                            tol=0.01, remove_text=False, style='mpl20')
+    @mpl3d_image_comparison(['voxels-xyz.png'], remove_text=False, style='mpl20')
     def test_xyz(self):
         fig, ax = plt.subplots(subplot_kw={"projection": "3d"})
 
@@ -1713,8 +1706,7 @@ def test_errorbar3d_errorevery():
                 errorevery=estep)
 
 
-@mpl3d_image_comparison(['errorbar3d.png'], style='mpl20',
-                        tol=0 if platform.machine() == 'x86_64' else 0.02)
+@mpl3d_image_comparison(['errorbar3d.png'], style='mpl20')
 def test_errorbar3d():
     """Tests limits, color styling, and legend for 3D errorbars."""
     fig = plt.figure()
@@ -1730,7 +1722,7 @@ def test_errorbar3d():
     ax.legend()
 
 
-@image_comparison(['stem3d.png'], style='mpl20', tol=0.009)
+@image_comparison(['stem3d.png'], style='mpl20')
 def test_stem3d():
     fig, axs = plt.subplots(2, 3, figsize=(8, 6),
                             constrained_layout=True,
@@ -2875,8 +2867,7 @@ def _make_triangulation_data():
     return x, y, z
 
 
-@mpl3d_image_comparison(['scale3d_artists_log.png'], style='mpl20',
-                        remove_text=False, tol=0.03)
+@mpl3d_image_comparison(['scale3d_artists_log.png'], style='mpl20', remove_text=False)
 def test_scale3d_artists_log():
     """Test all 3D artist types with log scale."""
     fig = plt.figure(figsize=(16, 12))

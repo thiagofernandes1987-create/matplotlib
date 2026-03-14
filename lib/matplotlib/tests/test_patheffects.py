@@ -1,4 +1,3 @@
-import platform
 
 import numpy as np
 
@@ -29,8 +28,7 @@ def test_patheffect1():
     ax1.grid(True, linestyle="-", path_effects=pe)
 
 
-@image_comparison(['patheffect2'], remove_text=True, style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.06)
+@image_comparison(['patheffect2'], remove_text=True, style='mpl20')
 def test_patheffect2():
 
     ax2 = plt.subplot()
@@ -45,8 +43,7 @@ def test_patheffect2():
                                                    foreground="w")])
 
 
-@image_comparison(['patheffect3'], style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.019)
+@image_comparison(['patheffect3'], style='mpl20')
 def test_patheffect3():
     p1, = plt.plot([1, 3, 5, 4, 3], 'o-b', lw=4)
     p1.set_path_effects([path_effects.SimpleLineShadow(),
@@ -120,7 +117,7 @@ def test_SimplePatchShadow_offset():
     assert pe._offset == (4, 5)
 
 
-@image_comparison(['collection'], tol=0.03, style='mpl20')
+@image_comparison(['collection'], style='mpl20')
 def test_collection():
     x, y = np.meshgrid(np.linspace(0, 10, 150), np.linspace(-5, 5, 100))
     data = np.sin(x) + np.cos(y)

@@ -1,7 +1,6 @@
 import collections
 import io
 import itertools
-import platform
 import time
 from unittest import mock
 import warnings
@@ -151,8 +150,7 @@ def test_various_labels():
     ax.legend(numpoints=1, loc='best')
 
 
-@image_comparison(['legend_labels_first.png'], remove_text=True, style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.013)
+@image_comparison(['legend_labels_first.png'], remove_text=True, style='mpl20')
 def test_labels_first():
     # test labels to left of markers
     fig, ax = plt.subplots()
@@ -162,8 +160,7 @@ def test_labels_first():
     ax.legend(loc='best', markerfirst=False)
 
 
-@image_comparison(['legend_multiple_keys.png'], remove_text=True, style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.013)
+@image_comparison(['legend_multiple_keys.png'], remove_text=True, style='mpl20')
 def test_multiple_keys():
     # test legend entries with multiple keys
     fig, ax = plt.subplots()
@@ -176,8 +173,7 @@ def test_multiple_keys():
                            (p2, p1): HandlerTuple(ndivide=None, pad=0)})
 
 
-@image_comparison(['rgba_alpha.png'], remove_text=True, style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.03)
+@image_comparison(['rgba_alpha.png'], remove_text=True, style='mpl20')
 def test_alpha_rgba():
     # This rcParam would override the explicit setting below, so disable it.
     plt.rcParams['legend.framealpha'] = None
@@ -187,8 +183,7 @@ def test_alpha_rgba():
     leg.legendPatch.set_facecolor([1, 0, 0, 0.5])
 
 
-@image_comparison(['rcparam_alpha.png'], remove_text=True, style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.03)
+@image_comparison(['rcparam_alpha.png'], remove_text=True, style='mpl20')
 def test_alpha_rcparam():
     fig, ax = plt.subplots()
     ax.plot(range(10), lw=5)
@@ -201,10 +196,8 @@ def test_alpha_rcparam():
         leg.legendPatch.set_facecolor([1, 0, 0, 0.5])
 
 
-@image_comparison(['fancy.png'], remove_text=True, style='mpl20', tol=0.05)
+@image_comparison(['fancy.png'], remove_text=True, style='mpl20')
 def test_fancy():
-    # Tolerance caused by changing default shadow "shade" from 0.3 to 1 - 0.7 =
-    # 0.30000000000000004
     # using subplot triggers some offsetbox functionality untested elsewhere
     plt.subplot(121)
     plt.plot([5] * 10, 'o--', label='XX')
@@ -215,8 +208,7 @@ def test_fancy():
                ncols=2, shadow=True, title="My legend", numpoints=1)
 
 
-@image_comparison(['framealpha'], remove_text=True, style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.024)
+@image_comparison(['framealpha'], remove_text=True, style='mpl20')
 def test_framealpha():
     x = np.linspace(1, 100, 100)
     y = x
@@ -520,8 +512,7 @@ def test_figure_legend_outside():
                         legbb[nn])
 
 
-@image_comparison(['legend_stackplot.png'], style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.031)
+@image_comparison(['legend_stackplot.png'], style='mpl20')
 def test_legend_stackplot():
     """Test legend for PolyCollection using stackplot."""
     # related to #1341, #1943, and PR #3303
@@ -656,8 +647,7 @@ def test_empty_bar_chart_with_legend():
     plt.legend()
 
 
-@image_comparison(['shadow_argument_types.png'], remove_text=True, style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.028)
+@image_comparison(['shadow_argument_types.png'], remove_text=True, style='mpl20')
 def test_shadow_argument_types():
     # Test that different arguments for shadow work as expected
     fig, ax = plt.subplots()

@@ -1,5 +1,4 @@
 import itertools
-import platform
 
 import numpy as np
 import pytest
@@ -180,8 +179,7 @@ def test_exceptions():
         plt.subplots(2, 2, sharey='blah')
 
 
-@image_comparison(['subplots_offset_text.png'], style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.028)
+@image_comparison(['subplots_offset_text.png'], style='mpl20')
 def test_subplots_offsettext():
     x = np.arange(0, 1e10, 1e9)
     y = np.arange(0, 100, 10)+1e5
