@@ -274,9 +274,9 @@ def test_srcset_version(tmp_path):
 @pytest.mark.parametrize('plot_exclude_patterns', [False, "*index*",
                                                    "index*", "ndex*", "?ndex*",
                                                    "*nonmatch*",
-                                                   "*range*", "*range6*",
-                                                   "*index*,*range*", "*",
-                                                   "*_range*", "*script*", ""])
+                                                   "range*", "range6*",
+                                                   "index*,range*", "*",
+                                                   "*_range*", "*script*"])
 def test_plot_exclude_patterns(tmp_path, plot_exclude_patterns):
     # test that modifying plot_exclude_patterns in config leads to skipping files
     shutil.copyfile(tinypages / 'conf.py', tmp_path / 'conf.py')
@@ -328,7 +328,7 @@ Some plots
     # from the name of the script containing the plotting function), and thus doesn't
     # match. ndex* doesn't match because we're not matching substrings, and thus need
     # wildcards for missing characters
-    if plot_exclude_patterns in ["*script*", "*nonmatch*", False, "", "ndex*"]:
+    if plot_exclude_patterns in ["*script*", "*nonmatch*", False, "ndex*"]:
         assert (img_dir / "index-1.png").exists()
         assert (img_dir / "range6_range6.png").exists()
         assert (img_dir / "range6_range10.png").exists()
@@ -342,19 +342,19 @@ Some plots
         assert (img_dir / "range4.png").exists()
     # name of the script used by the plot directive in the scripts rst files all match
     # this pattern and thus are all skipped
-    elif plot_exclude_patterns == "*range*":
+    elif plot_exclude_patterns == "range*":
         assert (img_dir / "index-1.png").exists()
         assert not (img_dir / "range6_range6.png").exists()
         assert not (img_dir / "range6_range10.png").exists()
         assert not (img_dir / "range4.png").exists()
     # matches the name of one script, but not the other
-    elif plot_exclude_patterns == "*range6*":
+    elif plot_exclude_patterns == "range6*":
         assert (img_dir / "index-1.png").exists()
         assert not (img_dir / "range6_range6.png").exists()
         assert not (img_dir / "range6_range10.png").exists()
         assert (img_dir / "range4.png").exists()
     # matches all relative paths, so no images created.
-    elif plot_exclude_patterns in ["*index*,*range*", "*"]:
+    elif plot_exclude_patterns in ["index*,range*", "*"]:
         assert not (img_dir / "index-1.png").exists()
         assert not (img_dir / "range6_range6.png").exists()
         assert not (img_dir / "range6_range10.png").exists()

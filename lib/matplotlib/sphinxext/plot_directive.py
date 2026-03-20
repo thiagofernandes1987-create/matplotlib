@@ -163,9 +163,10 @@ plot_srcset
     error will be raised.
 
 plot_exclude_patterns
-    List of wildcard (fnmatch) patterns to check against to selectively skip
-    plot directives. If any pattern matches the relative path of the file
+    List of non-recursive glob-style patterns to check against to selectively
+    skip plot directives. If any pattern matches the relative path of the file
     containing the plot directive, then that plot directive will be skipped.
+    Matches are computed using :external+python:meth:`pathlib.PurePath.match`.
 
 Notes on how it works
 ---------------------
@@ -185,7 +186,6 @@ and *TEMPLATE_SRCSET*.
 from collections import defaultdict
 import contextlib
 import doctest
-import fnmatch
 from io import StringIO
 import itertools
 import os
@@ -932,7 +932,7 @@ def run(arguments, content, options, state_machine, state, lineno):
 
     # make figures
     try:
-        if any([fnmatch.fnmatch(source_rel_name, pattern) for pattern in
+        if any([Path(source_rel_name).match(pattern) for pattern in
                 config.plot_exclude_patterns]):
             results = [(code, [])]
         else:
