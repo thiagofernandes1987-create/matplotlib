@@ -15,7 +15,7 @@ from mpl_toolkits.axisartist.grid_helper_curvelinear import \
     GridHelperCurveLinear
 
 
-@image_comparison(['custom_transform.png'], style='mpl20', tol=0.2)
+@image_comparison(['custom_transform.png'], style='mpl20')
 def test_custom_transform():
     plt.rcParams.update({"xtick.direction": "in", "ytick.direction": "inout"})
 

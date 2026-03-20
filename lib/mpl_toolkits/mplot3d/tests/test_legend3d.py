@@ -1,4 +1,3 @@
-import platform
 
 import numpy as np
 
@@ -27,8 +26,7 @@ def test_legend_bar():
     ax.legend([b1[0], b2[0]], ['up', 'down'])
 
 
-@image_comparison(['fancy.png'], remove_text=True, style='mpl20',
-                  tol=0 if platform.machine() == 'x86_64' else 0.011)
+@image_comparison(['fancy.png'], remove_text=True, style='mpl20')
 def test_fancy():
     fig, ax = plt.subplots(subplot_kw=dict(projection='3d'))
     ax.plot(np.arange(10), np.full(10, 5), np.full(10, 5), 'o--', label='line')
