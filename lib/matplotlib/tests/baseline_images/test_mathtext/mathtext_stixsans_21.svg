@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-03-01T22:41:07.049109</dc:date>
+    <dc:date>2026-03-12T18:23:42.551224</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1920+g7b52e93248, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -457,35 +457,35 @@ L 3110 2899
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#DejaVuSans-29" transform="translate(0 0.1125)"/>
-    <use xlink:href="#DejaVuSans-52" transform="translate(53.519531 0.1125)"/>
-    <use xlink:href="#DejaVuSans-52" transform="translate(114.701172 0.1125)"/>
-    <use xlink:href="#DejaVuSans-1d" transform="translate(175.882812 0.1125)"/>
-    <use xlink:href="#DejaVuSans-3" transform="translate(209.574219 0.1125)"/>
-    <use xlink:href="#STIXNonUnicode-Italic-55" transform="translate(241.361328 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Italic-3da" transform="translate(301.546664 51.465625) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3d9" transform="translate(301.546664 -36.184375) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-e" transform="translate(330.946653 -36.184375) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc0" transform="translate(392.89661 -36.184375) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-20" transform="translate(450.161422 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Regular-aaf" transform="translate(538.661361 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Regular-aa5" transform="translate(577.561324 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Regular-aaa" transform="translate(599.561309 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Regular-b" transform="translate(648.26126 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(681.561233 0.1125)"/>
-    <use xlink:href="#STIXNonUnicode-Italic-64" transform="translate(731.561187 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Italic-3d6" transform="translate(788.061126 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Italic-3da" transform="translate(821.661102 -14.986458) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3e4" transform="translate(841.70593 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Italic-3d9" transform="translate(870.805906 -14.986458) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-c" transform="translate(888.470739 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Italic-3d5" transform="translate(921.770712 0.1125)"/>
-    <use xlink:href="#STIXGeneral-Regular-425" transform="translate(976.103019 41.684965) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc4" transform="translate(1024.052976 41.684965) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3e4" transform="translate(1059.052944 41.684965) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3d9" transform="translate(1079.422927 31.115694) scale(0.49)"/>
-    <use xlink:href="#STIXGeneral-Regular-12" transform="translate(1091.78831 41.684965) scale(0.7)"/>
-    <use xlink:href="#STIXNonUnicode-Italic-68" transform="translate(1111.248291 41.684965) scale(0.7)"/>
+    <use xlink:href="#DejaVuSans-29" transform="translate(0 0.35)"/>
+    <use xlink:href="#DejaVuSans-52" transform="translate(53.519531 0.35)"/>
+    <use xlink:href="#DejaVuSans-52" transform="translate(114.701172 0.35)"/>
+    <use xlink:href="#DejaVuSans-1d" transform="translate(175.882812 0.35)"/>
+    <use xlink:href="#DejaVuSans-3" transform="translate(209.574219 0.35)"/>
+    <use xlink:href="#STIXNonUnicode-Italic-55" transform="translate(241.361328 0.35)"/>
+    <use xlink:href="#STIXGeneral-Italic-3da" transform="translate(301.536273 51.465625) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3d9" transform="translate(301.536273 -36.184375) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-e" transform="translate(330.936263 -36.184375) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc0" transform="translate(392.88622 -36.184375) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-20" transform="translate(450.136188 0.35)"/>
+    <use xlink:href="#STIXGeneral-Regular-aaf" transform="translate(538.636127 0.35)"/>
+    <use xlink:href="#STIXGeneral-Regular-aa5" transform="translate(577.53609 0.35)"/>
+    <use xlink:href="#STIXGeneral-Regular-aaa" transform="translate(599.536075 0.35)"/>
+    <use xlink:href="#STIXGeneral-Regular-b" transform="translate(648.236026 0.35)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(681.535999 0.35)"/>
+    <use xlink:href="#STIXNonUnicode-Italic-64" transform="translate(731.535953 0.35)"/>
+    <use xlink:href="#STIXGeneral-Italic-3d6" transform="translate(788.035892 0.35)"/>
+    <use xlink:href="#STIXGeneral-Italic-3da" transform="translate(821.635867 -14.65) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3e4" transform="translate(841.665852 0.35)"/>
+    <use xlink:href="#STIXGeneral-Italic-3d9" transform="translate(870.765828 -14.65) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-c" transform="translate(888.415817 0.35)"/>
+    <use xlink:href="#STIXGeneral-Italic-3d5" transform="translate(921.71579 0.35)"/>
+    <use xlink:href="#STIXGeneral-Regular-425" transform="translate(976.110441 41.65) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc4" transform="translate(1024.060398 41.65) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3e4" transform="translate(1059.060366 41.65) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3d9" transform="translate(1079.430349 31.15) scale(0.49)"/>
+    <use xlink:href="#STIXGeneral-Regular-12" transform="translate(1091.785341 41.65) scale(0.7)"/>
+    <use xlink:href="#STIXNonUnicode-Italic-68" transform="translate(1111.245322 41.65) scale(0.7)"/>
    </g>
   </g>
  </g>

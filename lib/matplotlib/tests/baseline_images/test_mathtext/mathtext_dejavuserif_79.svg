@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-03-01T22:41:09.671791</dc:date>
+    <dc:date>2026-03-12T18:23:45.071114</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1920+g7b52e93248, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -148,24 +148,24 @@ Q 2797 -91 2034 -91
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#DejaVuSerif-Italic-341" transform="translate(0 0.853835)"/>
-    <use xlink:href="#DejaVuSerif-Italic-5b" transform="translate(82.451328 49.99375) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-14" transform="translate(130.77418 34.728835) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-15" transform="translate(130.77418 -35.97429) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-Italic-5b" transform="translate(182.468672 59.665625) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-13" transform="translate(182.468672 -39.47382) scale(0.7)"/>
-    <path d="M 0 70.760085 
-L 0 77.010085 
-L 81.542969 77.010085 
-L 81.542969 70.760085 
-L 0 70.760085 
+    <use xlink:href="#DejaVuSerif-Italic-341" transform="translate(0 0.857466)"/>
+    <use xlink:href="#DejaVuSerif-Italic-5b" transform="translate(82.451294 49.99375) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-14" transform="translate(130.774048 34.732466) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-15" transform="translate(130.774048 -35.970659) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-Italic-5b" transform="translate(182.468506 59.665625) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-13" transform="translate(182.468506 -39.470659) scale(0.7)"/>
+    <path d="M 0 70.763716 
+L 0 77.013716 
+L 81.542969 77.013716 
+L 81.542969 70.763716 
+L 0 70.763716 
 z
 "/>
-    <path d="M 130.77418 22.228835 
-L 130.77418 28.478835 
-L 175.310313 28.478835 
-L 175.310313 22.228835 
-L 130.77418 22.228835 
+    <path d="M 130.774048 22.232466 
+L 130.774048 28.482466 
+L 175.310181 28.482466 
+L 175.310181 22.232466 
+L 130.774048 22.232466 
 z
 "/>
    </g>

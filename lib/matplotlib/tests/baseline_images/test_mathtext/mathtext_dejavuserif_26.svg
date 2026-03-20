@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2025-07-11T18:20:18.863801</dc:date>
+    <dc:date>2026-03-12T19:45:37.906996</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1079+g8ff030e131, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2072+gb1cf5d4866.d20260312, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,9 +30,9 @@ z
   </g>
   <g id="text_1">
    <!-- $\ddot{o}\acute{e}\grave{e}\hat{O}\breve{\imath}\tilde{n}\vec{q}$ -->
-   <g transform="translate(163.74 32.1) scale(0.12 -0.12)">
+   <g transform="translate(163.74 31.918594) scale(0.12 -0.12)">
     <defs>
-     <path id="DejaVuSerif-308" d="M -2228 4903 
+     <path id="DejaVuSerif-2b5" d="M -2228 4903 
 Q -2078 4903 -1970 4795 
 Q -1863 4688 -1863 4538 
 Q -1863 4378 -1966 4275 
@@ -53,7 +53,7 @@ Q -1375 4688 -1267 4795
 Q -1160 4903 -1010 4903 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Italic-6f" d="M 1644 219 
+     <path id="DejaVuSerif-Italic-52" d="M 1644 219 
 Q 2106 219 2414 584 
 Q 2722 950 2859 1663 
 Q 2922 1988 2922 2241 
@@ -78,14 +78,14 @@ Q 3378 869 2845 389
 Q 2313 -91 1584 -91 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-301" d="M -1166 5119 
+     <path id="DejaVuSerif-2ae" d="M -1166 5119 
 L -544 5119 
 L -1606 3944 
 L -1972 3944 
 L -1166 5119 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Italic-65" d="M 938 1275 
+     <path id="DejaVuSerif-Italic-48" d="M 938 1275 
 Q 925 1156 925 1050 
 Q 925 756 1031 563 
 Q 1216 219 1709 219 
@@ -111,14 +111,14 @@ Q 1181 2466 1003 1606
 Q 2006 1653 2541 1975 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-300" d="M -2034 5113 
+     <path id="DejaVuSerif-2ad" d="M -2034 5113 
 L -1222 3938 
 L -1587 3938 
 L -2650 5113 
 L -2034 5113 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-302" d="M -1862 5119 
+     <path id="DejaVuSerif-2af" d="M -1862 5119 
 L -1337 5119 
 L -603 3944 
 L -966 3944 
@@ -128,7 +128,7 @@ L -2597 3944
 L -1862 5119 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Italic-4f" d="M 2219 244 
+     <path id="DejaVuSerif-Italic-32" d="M 2219 244 
 Q 2984 244 3478 770 
 Q 3972 1297 4172 2328 
 Q 4372 3363 4084 3889 
@@ -155,7 +155,7 @@ Q 3481 219 3056 64
 Q 2631 -91 2153 -91 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-306" d="M -2578 5025 
+     <path id="DejaVuSerif-2b3" d="M -2578 5025 
 L -2278 5025 
 Q -2237 4778 -2074 4667 
 Q -1912 4556 -1600 4556 
@@ -168,7 +168,7 @@ Q -2053 4128 -2300 4353
 Q -2547 4578 -2578 5025 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Italic-131" d="M 1097 331 
+     <path id="DejaVuSerif-Italic-f3" d="M 1097 331 
 L 1641 331 
 L 1578 0 
 L 459 0 
@@ -179,7 +179,7 @@ L 1678 3322
 L 1097 331 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-303" d="M -1631 4281 
+     <path id="DejaVuSerif-2b0" d="M -1631 4281 
 L -1810 4453 
 Q -1891 4528 -1942 4551 
 Q -1994 4575 -2053 4575 
@@ -202,7 +202,7 @@ Q -1316 4091 -1416 4134
 Q -1516 4178 -1631 4281 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Italic-6e" d="M 450 0 
+     <path id="DejaVuSerif-Italic-51" d="M 450 0 
 L 1031 2988 
 L 481 2988 
 L 544 3322 
@@ -227,7 +227,7 @@ L 1025 0
 L 450 0 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Regular-20d7" d="M -109 4186 
+     <path id="STIXGeneral-Regular-350" d="M -109 4186 
 L -954 3507 
 L -1069 3558 
 Q -755 3821 -755 3917 
@@ -245,7 +245,7 @@ L -960 4864
 L -109 4186 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Italic-71" d="M 2684 519 
+     <path id="DejaVuSerif-Italic-54" d="M 2684 519 
 Q 2469 206 2206 56 
 Q 1944 -91 1597 -91 
 Q 1047 -91 769 281 
@@ -273,20 +273,20 @@ Q 3169 3094 2916 3094
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#DejaVuSerif-308" transform="translate(62.535645 1.5625)"/>
-    <use xlink:href="#DejaVuSerif-Italic-6f" transform="translate(0 0.921875)"/>
-    <use xlink:href="#DejaVuSerif-301" transform="translate(116.8125 5.125)"/>
-    <use xlink:href="#DejaVuSerif-Italic-65" transform="translate(60.205078 0.921875)"/>
-    <use xlink:href="#DejaVuSerif-300" transform="translate(186.585938 5.21875)"/>
-    <use xlink:href="#DejaVuSerif-Italic-65" transform="translate(119.384766 0.921875)"/>
-    <use xlink:href="#DejaVuSerif-302" transform="translate(254.638184 26.015625)"/>
-    <use xlink:href="#DejaVuSerif-Italic-4f" transform="translate(178.564453 0.921875)"/>
-    <use xlink:href="#DejaVuSerif-306" transform="translate(305.82373 0.828125)"/>
-    <use xlink:href="#DejaVuSerif-Italic-131" transform="translate(260.546875 0.921875)"/>
-    <use xlink:href="#DejaVuSerif-303" transform="translate(358.036621 2.828125)"/>
-    <use xlink:href="#DejaVuSerif-Italic-6e" transform="translate(292.529297 0.921875)"/>
-    <use xlink:href="#STIXGeneral-Regular-20d7" transform="translate(420.233887 12)"/>
-    <use xlink:href="#DejaVuSerif-Italic-71" transform="translate(356.933594 0.921875)"/>
+    <use xlink:href="#DejaVuSerif-2b5" transform="translate(62.535645 1.5625)"/>
+    <use xlink:href="#DejaVuSerif-Italic-52" transform="translate(0 0.921875)"/>
+    <use xlink:href="#DejaVuSerif-2ae" transform="translate(116.8125 5.125)"/>
+    <use xlink:href="#DejaVuSerif-Italic-48" transform="translate(60.205078 0.921875)"/>
+    <use xlink:href="#DejaVuSerif-2ad" transform="translate(186.585938 5.21875)"/>
+    <use xlink:href="#DejaVuSerif-Italic-48" transform="translate(119.384766 0.921875)"/>
+    <use xlink:href="#DejaVuSerif-2af" transform="translate(254.638184 26.015625)"/>
+    <use xlink:href="#DejaVuSerif-Italic-32" transform="translate(178.564453 0.921875)"/>
+    <use xlink:href="#DejaVuSerif-2b3" transform="translate(305.82373 0.828125)"/>
+    <use xlink:href="#DejaVuSerif-Italic-f3" transform="translate(260.546875 0.921875)"/>
+    <use xlink:href="#DejaVuSerif-2b0" transform="translate(358.036621 2.828125)"/>
+    <use xlink:href="#DejaVuSerif-Italic-51" transform="translate(292.529297 0.921875)"/>
+    <use xlink:href="#STIXGeneral-Regular-350" transform="translate(420.233887 12)"/>
+    <use xlink:href="#DejaVuSerif-Italic-54" transform="translate(356.933594 0.921875)"/>
    </g>
   </g>
  </g>

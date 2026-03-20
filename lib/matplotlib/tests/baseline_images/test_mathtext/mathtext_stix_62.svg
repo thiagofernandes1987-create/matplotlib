@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:28:14.976751</dc:date>
+    <dc:date>2026-03-12T18:23:42.663003</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- ${y}_{3}^{\prime \prime \prime }$ -->
-   <g transform="translate(182.04 30.3) scale(0.12 -0.12)">
+   <g transform="translate(182.04 30.42) scale(0.12 -0.12)">
     <defs>
      <path id="STIXGeneral-Italic-5c" d="M 1555 1190 
 L 1690 486 
@@ -110,11 +110,11 @@ Q 768 3942 390 3264
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#STIXGeneral-Italic-5c" transform="translate(0 0.073924)"/>
-    <use xlink:href="#STIXGeneral-Regular-330" transform="translate(50.573088 40.542188) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-330" transform="translate(70.803073 40.542188) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-330" transform="translate(91.033058 40.542188) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-16" transform="translate(44.399963 -31.773438) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-5c" transform="translate(0 0.242188)"/>
+    <use xlink:href="#STIXGeneral-Regular-330" transform="translate(50.509651 41.542188) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-330" transform="translate(70.739636 41.542188) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-330" transform="translate(90.969621 41.542188) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-16" transform="translate(44.399963 -30.773438) scale(0.7)"/>
    </g>
   </g>
  </g>

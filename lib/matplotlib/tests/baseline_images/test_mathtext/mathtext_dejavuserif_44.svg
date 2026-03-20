@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:27:48.697094</dc:date>
+    <dc:date>2026-03-12T18:23:45.655056</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- $\frac{x+{y}^{2}}{k+1}$ -->
-   <g transform="translate(176.22 32.4) scale(0.12 -0.12)">
+   <g transform="translate(176.22 31.68) scale(0.12 -0.12)">
     <defs>
      <path id="DejaVuSerif-Italic-5b" d="M 409 0 
 L 19 0 
@@ -152,18 +152,18 @@ L 909 0
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#DejaVuSerif-Italic-5b" transform="translate(6.25 56.721725) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-e" transform="translate(59.00293 56.721725) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-Italic-5c" transform="translate(130.930664 56.721725) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-15" transform="translate(173.44387 85.632812) scale(0.49)"/>
-    <use xlink:href="#DejaVuSerif-Italic-4e" transform="translate(20.25 -30.770463) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-e" transform="translate(75.942383 -30.770463) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-14" transform="translate(147.870117 -30.770463) scale(0.7)"/>
-    <path d="M 6.25 28.6686 
-L 6.25 34.9186 
-L 206.435882 34.9186 
-L 206.435882 28.6686 
-L 6.25 28.6686 
+    <use xlink:href="#DejaVuSerif-Italic-5b" transform="translate(6.25 50.722813) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-e" transform="translate(59.00293 50.722813) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-Italic-5c" transform="translate(130.930664 50.722813) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-15" transform="translate(173.44395 79.632812) scale(0.49)"/>
+    <use xlink:href="#DejaVuSerif-Italic-4e" transform="translate(20.25 -36.769375) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-e" transform="translate(75.942383 -36.769375) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-14" transform="translate(147.870117 -36.769375) scale(0.7)"/>
+    <path d="M 6.25 22.669688 
+L 6.25 28.919688 
+L 206.435893 28.919688 
+L 206.435893 22.669688 
+L 6.25 22.669688 
 z
 "/>
    </g>

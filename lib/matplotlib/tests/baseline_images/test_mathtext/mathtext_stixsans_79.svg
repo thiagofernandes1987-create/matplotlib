@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-03-01T22:41:08.967097</dc:date>
+    <dc:date>2026-03-12T18:23:44.522860</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1920+g7b52e93248, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -152,24 +152,24 @@ Q 2547 1651 2547 2112
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#STIXNonUnicode-Italic-6d" transform="translate(0 1.219236)"/>
-    <use xlink:href="#STIXGeneral-Italic-3e8" transform="translate(64.58533 43.68125) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc0" transform="translate(106.840139 35.094236) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(106.840139 -30.971389) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3e8" transform="translate(149.675498 55.292187) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-cbf" transform="translate(149.675498 -34.493972) scale(0.7)"/>
-    <path d="M 0 64.625486 
-L 0 70.875486 
-L 62.999939 70.875486 
-L 62.999939 64.625486 
-L 0 64.625486 
+    <use xlink:href="#STIXNonUnicode-Italic-6d" transform="translate(0 1.045)"/>
+    <use xlink:href="#STIXGeneral-Italic-3e8" transform="translate(64.574939 43.68125) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc0" transform="translate(106.814905 34.92) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(106.814905 -31.145625) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3e8" transform="translate(149.639873 55.292187) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-cbf" transform="translate(149.639873 -34.645639) scale(0.7)"/>
+    <path d="M 0 64.45125 
+L 0 70.70125 
+L 62.999939 70.70125 
+L 62.999939 64.45125 
+L 0 64.45125 
 z
 "/>
-    <path d="M 106.840139 22.594236 
-L 106.840139 28.844236 
-L 141.840107 28.844236 
-L 141.840107 22.594236 
-L 106.840139 22.594236 
+    <path d="M 106.814905 22.42 
+L 106.814905 28.67 
+L 141.814873 28.67 
+L 141.814873 22.42 
+L 106.814905 22.42 
 z
 "/>
    </g>

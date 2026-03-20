@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-03-01T22:41:05.826312</dc:date>
+    <dc:date>2026-03-12T18:23:41.972980</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1920+g7b52e93248, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -509,14 +509,14 @@ z
     <use xlink:href="#Cmr10-29" transform="translate(338.03731 -103.5625) scale(0.7)"/>
     <use xlink:href="#Cmr10-64" transform="translate(406.417233 -103.5625) scale(0.7)"/>
     <use xlink:href="#Cmmi10-79" transform="translate(441.417233 0.419792)"/>
-    <use xlink:href="#Cmmi10-37" transform="translate(494.200436 -14.974532) scale(0.7)"/>
-    <use xlink:href="#Cmmi10-69" transform="translate(518.297115 -14.974532) scale(0.7)"/>
-    <use xlink:href="#Cmmi10-4b" transform="translate(552.947222 0.419792)"/>
-    <use xlink:href="#Cmmi10-69" transform="translate(595.867144 -14.974532) scale(0.7)"/>
-    <use xlink:href="#Cmmi10-3e" transform="translate(624.646441 -14.974532) scale(0.7)"/>
-    <use xlink:href="#Cmmi10-7f" transform="translate(666.918618 0.419792)"/>
-    <use xlink:href="#Cmmi10-3e" transform="translate(710.131509 -14.974532) scale(0.7)"/>
-    <use xlink:href="#Cmmi10-37" transform="translate(746.532876 -14.974532) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-37" transform="translate(494.200436 -14.58017) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-69" transform="translate(518.297115 -14.58017) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-4b" transform="translate(552.796828 0.419792)"/>
+    <use xlink:href="#Cmmi10-69" transform="translate(595.71675 -14.58017) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-3e" transform="translate(624.496046 -14.58017) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-7f" transform="translate(666.617829 0.419792)"/>
+    <use xlink:href="#Cmmi10-3e" transform="translate(709.83072 -14.58017) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-37" transform="translate(746.232087 -14.58017) scale(0.7)"/>
    </g>
   </g>
  </g>

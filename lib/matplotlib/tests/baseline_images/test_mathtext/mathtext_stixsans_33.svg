@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-03-01T22:41:07.541051</dc:date>
+    <dc:date>2026-03-12T18:23:42.927222</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1920+g7b52e93248, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -163,25 +163,25 @@ L 2931 4326
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#STIXGeneral-Regular-cc2" transform="translate(0 73.993125) scale(0.49)"/>
-    <use xlink:href="#STIXSizeOneSym-Regular-26" transform="translate(-19.348983 -5.765625) scale(0.82973)"/>
-    <use xlink:href="#STIXGeneral-Italic-3ce" transform="translate(87.098938 45.407813) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(136.098896 34.838542) scale(0.49)"/>
-    <use xlink:href="#STIXGeneral-Italic-3cf" transform="translate(102.098938 -30.253646) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-20" transform="translate(200.934264 0.482812)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc4" transform="translate(289.434203 0.482812)"/>
-    <path d="M 68.348938 122.75 
-L 68.348938 129 
-L 180.934264 129 
-L 180.934264 122.75 
-L 68.348938 122.75 
+    <use xlink:href="#STIXGeneral-Regular-cc2" transform="translate(0 74.024375) scale(0.49)"/>
+    <use xlink:href="#STIXSizeOneSym-Regular-26" transform="translate(-19.324287 -5.6875) scale(0.829355)"/>
+    <use xlink:href="#STIXGeneral-Italic-3ce" transform="translate(87.074242 45.407813) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(136.074199 34.907813) scale(0.49)"/>
+    <use xlink:href="#STIXGeneral-Italic-3cf" transform="translate(102.074242 -30.184375) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-20" transform="translate(200.899177 0.560937)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc4" transform="translate(289.399116 0.560937)"/>
+    <path d="M 68.324242 122.75 
+L 68.324242 129 
+L 180.899177 129 
+L 180.899177 122.75 
+L 68.324242 122.75 
 z
 "/>
-    <path d="M 87.098938 22.338542 
-L 87.098938 28.588542 
-L 162.184264 28.588542 
-L 162.184264 22.338542 
-L 87.098938 22.338542 
+    <path d="M 87.074242 22.407813 
+L 87.074242 28.657813 
+L 162.149177 28.657813 
+L 162.149177 22.407813 
+L 87.074242 22.407813 
 z
 "/>
    </g>

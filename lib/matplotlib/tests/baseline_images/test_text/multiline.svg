@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-14T03:35:15.570131</dc:date>
+    <dc:date>2026-03-12T19:47:24.105076</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1864+g6f7d0e9a17, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2072+gb1cf5d4866.d20260312, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -61,7 +61,7 @@ L 518.4 43.2
    <g id="matplotlib.axis_2"/>
    <g id="text_1">
     <!-- TpTpTp -->
-    <g transform="translate(123.91125 187.996875) scale(0.2 -0.2)">
+    <g transform="translate(123.91125 189.997266) scale(0.2 -0.2)">
      <defs>
       <path id="DejaVuSans-37" d="M -19 4666 
 L 3928 4666 
@@ -109,7 +109,7 @@ z
      <use xlink:href="#DejaVuSans-53" transform="translate(310.203125 0)"/>
     </g>
     <!-- $M$ -->
-    <g transform="translate(151.48 210.3925) scale(0.2 -0.2)">
+    <g transform="translate(151.48 214.001172) scale(0.2 -0.2)">
      <defs>
       <path id="Cmmi10-2d" d="M 325 0 
 Q 263 0 263 84 
@@ -173,7 +173,7 @@ z
      <use xlink:href="#Cmmi10-2d" transform="translate(0 0.6875)"/>
     </g>
     <!-- TpTpTp -->
-    <g transform="translate(123.91125 232.788125) scale(0.2 -0.2)">
+    <g transform="translate(123.91125 238.005078) scale(0.2 -0.2)">
      <use xlink:href="#DejaVuSans-37"/>
      <use xlink:href="#DejaVuSans-53" transform="translate(61.078125 0)"/>
      <use xlink:href="#DejaVuSans-37" transform="translate(124.5625 0)"/>
@@ -184,7 +184,7 @@ z
    </g>
    <g id="text_2">
     <!-- TpTpTp -->
-    <g transform="translate(257.83125 187.996875) scale(0.2 -0.2)">
+    <g transform="translate(257.83125 189.997266) scale(0.2 -0.2)">
      <use xlink:href="#DejaVuSans-37"/>
      <use xlink:href="#DejaVuSans-53" transform="translate(61.078125 0)"/>
      <use xlink:href="#DejaVuSans-37" transform="translate(124.5625 0)"/>
@@ -193,14 +193,14 @@ z
      <use xlink:href="#DejaVuSans-53" transform="translate(310.203125 0)"/>
     </g>
     <!-- $M^{M^{M^{M}}}$ -->
-    <g transform="translate(265.7 220.23625) scale(0.2 -0.2)">
-     <use xlink:href="#Cmmi10-2d" transform="translate(0 0.768083)"/>
-     <use xlink:href="#Cmmi10-2d" transform="translate(113.399993 43.142845) scale(0.7)"/>
-     <use xlink:href="#Cmmi10-2d" transform="translate(192.779989 72.805179) scale(0.49)"/>
-     <use xlink:href="#Cmmi10-2d" transform="translate(248.345985 93.568812) scale(0.343)"/>
+    <g transform="translate(265.7 221.605859) scale(0.2 -0.2)">
+     <use xlink:href="#Cmmi10-2d" transform="translate(0 0.14539)"/>
+     <use xlink:href="#Cmmi10-2d" transform="translate(113.347916 41.434624) scale(0.7)"/>
+     <use xlink:href="#Cmmi10-2d" transform="translate(192.691458 70.337088) scale(0.49)"/>
+     <use xlink:href="#Cmmi10-2d" transform="translate(248.231937 90.568813) scale(0.343)"/>
     </g>
     <!-- TpTpTp -->
-    <g transform="translate(257.83125 242.631875) scale(0.2 -0.2)">
+    <g transform="translate(257.83125 245.609766) scale(0.2 -0.2)">
      <use xlink:href="#DejaVuSans-37"/>
      <use xlink:href="#DejaVuSans-53" transform="translate(61.078125 0)"/>
      <use xlink:href="#DejaVuSans-37" transform="translate(124.5625 0)"/>
@@ -211,7 +211,7 @@ z
    </g>
    <g id="text_3">
     <!-- TpTpTp -->
-    <g transform="translate(391.75125 187.996875) scale(0.2 -0.2)">
+    <g transform="translate(391.75125 189.997266) scale(0.2 -0.2)">
      <use xlink:href="#DejaVuSans-37"/>
      <use xlink:href="#DejaVuSans-53" transform="translate(61.078125 0)"/>
      <use xlink:href="#DejaVuSans-37" transform="translate(124.5625 0)"/>
@@ -220,7 +220,7 @@ z
      <use xlink:href="#DejaVuSans-53" transform="translate(310.203125 0)"/>
     </g>
     <!-- $M_{q_{q_{q}}}$ -->
-    <g transform="translate(411.22 210.3925) scale(0.2 -0.2)">
+    <g transform="translate(411.32 214.001172) scale(0.2 -0.2)">
      <defs>
       <path id="Cmmi10-52" d="M 941 -1159 
 Q 963 -1019 1025 -1019 
@@ -264,12 +264,12 @@ z
 " transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#Cmmi10-2d" transform="translate(0 0.6875)"/>
-     <use xlink:href="#Cmmi10-52" transform="translate(97.021484 -14.706823) scale(0.7)"/>
-     <use xlink:href="#Cmmi10-52" transform="translate(128.227539 -25.48285) scale(0.49)"/>
-     <use xlink:href="#Cmmi10-52" transform="translate(150.071777 -33.026068) scale(0.343)"/>
+     <use xlink:href="#Cmmi10-52" transform="translate(97.021484 -14.312462) scale(0.7)"/>
+     <use xlink:href="#Cmmi10-52" transform="translate(128.227539 -24.812435) scale(0.49)"/>
+     <use xlink:href="#Cmmi10-52" transform="translate(150.071777 -32.162416) scale(0.343)"/>
     </g>
     <!-- TpTpTp -->
-    <g transform="translate(391.75125 236.82875) scale(0.2 -0.2)">
+    <g transform="translate(391.75125 241.200391) scale(0.2 -0.2)">
      <use xlink:href="#DejaVuSans-37"/>
      <use xlink:href="#DejaVuSans-53" transform="translate(61.078125 0)"/>
      <use xlink:href="#DejaVuSans-37" transform="translate(124.5625 0)"/>
@@ -280,7 +280,7 @@ z
    </g>
    <g id="text_4">
     <!-- multiline -->
-    <g transform="translate(263.806875 22.07515) scale(0.144 -0.144)">
+    <g transform="translate(263.806875 20.916063) scale(0.144 -0.144)">
      <defs>
       <path id="DejaVuSans-50" d="M 3328 2828 
 Q 3544 3216 3844 3400 

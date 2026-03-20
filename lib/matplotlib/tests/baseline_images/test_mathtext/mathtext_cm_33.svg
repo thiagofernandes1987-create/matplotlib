@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-03-01T22:41:04.764500</dc:date>
+    <dc:date>2026-03-12T18:23:41.120866</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1920+g7b52e93248, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- $\sqrt[3]{\frac{X_2}{Y}}=5$ -->
-   <g transform="translate(167.4 32.88) scale(0.12 -0.12)">
+   <g transform="translate(167.4 32.82) scale(0.12 -0.12)">
     <defs>
      <path id="Cmr10-6e" d="M 609 494 
 Q 759 275 1012 169 
@@ -346,25 +346,25 @@ Q 569 725 556 728
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#Cmr10-6e" transform="translate(0 75.32125) scale(0.49)"/>
-    <use xlink:href="#Cmex10-15" transform="translate(-18.945312 121.515625) scale(0.869039)"/>
-    <use xlink:href="#Cmmi10-85" transform="translate(86.695312 45.93125) scale(0.7)"/>
-    <use xlink:href="#Cmr10-31" transform="translate(144.664062 35.155224) scale(0.49)"/>
-    <use xlink:href="#Cmmi10-56" transform="translate(109.695312 -31.413526) scale(0.7)"/>
-    <use xlink:href="#Cmr10-29" transform="translate(212.023687 0.803125)"/>
-    <use xlink:href="#Cmr10-78" transform="translate(309.709291 0.803125)"/>
-    <path d="M 67.945312 124.75 
-L 67.945312 131 
-L 192.023629 131 
-L 192.023629 124.75 
-L 67.945312 124.75 
+    <use xlink:href="#Cmr10-6e" transform="translate(0 74.4275) scale(0.49)"/>
+    <use xlink:href="#Cmex10-15" transform="translate(-18.875 120.53125) scale(0.867506)"/>
+    <use xlink:href="#Cmmi10-85" transform="translate(86.625 44.93125) scale(0.7)"/>
+    <use xlink:href="#Cmr10-31" transform="translate(144.59375 34.431277) scale(0.49)"/>
+    <use xlink:href="#Cmmi10-56" transform="translate(109.625 -32.137473) scale(0.7)"/>
+    <use xlink:href="#Cmr10-29" transform="translate(211.848098 0.06875)"/>
+    <use xlink:href="#Cmr10-78" transform="translate(309.533702 0.06875)"/>
+    <path d="M 67.875 123.75 
+L 67.875 130 
+L 191.848041 130 
+L 191.848041 123.75 
+L 67.875 123.75 
 z
 "/>
-    <path d="M 86.695312 22.655224 
-L 86.695312 28.905224 
-L 173.273629 28.905224 
-L 173.273629 22.655224 
-L 86.695312 22.655224 
+    <path d="M 86.625 21.931277 
+L 86.625 28.181277 
+L 173.098041 28.181277 
+L 173.098041 21.931277 
+L 86.625 21.931277 
 z
 "/>
    </g>

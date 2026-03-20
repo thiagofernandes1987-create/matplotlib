@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:27:41.067071</dc:date>
+    <dc:date>2026-03-12T19:45:27.803298</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2072+gb1cf5d4866.d20260312, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- ${x}^{2}{y}^{2}$ -->
-   <g transform="translate(177.54 31.02) scale(0.12 -0.12)">
+   <g transform="translate(177.54 30.898594) scale(0.12 -0.12)">
     <defs>
      <path id="STIXGeneral-Italic-3e8" d="M 3482 2899 
 L 2202 1510 
@@ -93,10 +93,10 @@ L 3616 2899
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#STIXGeneral-Italic-3e8" transform="translate(0 0.11191)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(57.712295 41.684375) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3e9" transform="translate(94.977107 0.11191)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(152.889398 41.684375) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3e8" transform="translate(0 0.384375)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(57.774639 41.684375) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3e9" transform="translate(95.024607 0.384375)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(152.999242 41.684375) scale(0.7)"/>
    </g>
   </g>
  </g>

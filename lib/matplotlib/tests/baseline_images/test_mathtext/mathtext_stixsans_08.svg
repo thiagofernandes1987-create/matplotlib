@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2025-07-15T18:44:36.195146</dc:date>
+    <dc:date>2026-03-12T19:45:26.148544</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1080+g9eab1d3926, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2072+gb1cf5d4866.d20260312, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,9 +30,9 @@ z
   </g>
   <g id="text_1">
    <!-- $x \sf x \bf x {\cal X} \rm x$ -->
-   <g transform="translate(173.1 30.31125) scale(0.12 -0.12)">
+   <g transform="translate(173.1 30.117188) scale(0.12 -0.12)">
     <defs>
-     <path id="STIXGeneral-Italic-1d639" d="M 3482 2899 
+     <path id="STIXGeneral-Italic-3e8" d="M 3482 2899 
 L 2202 1510 
 L 2893 0 
 L 2291 0 
@@ -47,7 +47,7 @@ L 2880 2899
 L 3482 2899 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Bold-1d605" d="M 3110 0 
+     <path id="STIXGeneral-Bold-625" d="M 3110 0 
 L 2227 0 
 L 1587 915 
 L 1011 0 
@@ -62,7 +62,7 @@ L 2054 1523
 L 3110 0 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXNonUnicode-Italic-e244" d="M 2842 3027 
+     <path id="STIXNonUnicode-Italic-8a" d="M 2842 3027 
 L 2906 2419 
 Q 3181 2547 3344 2627 
 Q 3507 2707 3724 2832 
@@ -112,7 +112,7 @@ Q 2387 4237 2579 3958
 Q 2771 3680 2842 3027 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Regular-1d5d1" d="M 2893 0 
+     <path id="STIXGeneral-Regular-ab4" d="M 2893 0 
 L 2291 0 
 L 1510 1120 
 L 794 0 
@@ -128,11 +128,11 @@ L 2893 0
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#STIXGeneral-Italic-1d639" transform="translate(0 0.796875)"/>
-    <use xlink:href="#STIXGeneral-Italic-1d639" transform="translate(48.199951 0.796875)"/>
-    <use xlink:href="#STIXGeneral-Bold-1d605" transform="translate(96.399902 0.796875)"/>
-    <use xlink:href="#STIXNonUnicode-Italic-e244" transform="translate(146.999847 0.796875)"/>
-    <use xlink:href="#STIXGeneral-Regular-1d5d1" transform="translate(216.199783 0.796875)"/>
+    <use xlink:href="#STIXGeneral-Italic-3e8" transform="translate(0 0.796875)"/>
+    <use xlink:href="#STIXGeneral-Italic-3e8" transform="translate(48.199951 0.796875)"/>
+    <use xlink:href="#STIXGeneral-Bold-625" transform="translate(96.399902 0.796875)"/>
+    <use xlink:href="#STIXNonUnicode-Italic-8a" transform="translate(146.999847 0.796875)"/>
+    <use xlink:href="#STIXGeneral-Regular-ab4" transform="translate(216.199783 0.796875)"/>
    </g>
   </g>
  </g>

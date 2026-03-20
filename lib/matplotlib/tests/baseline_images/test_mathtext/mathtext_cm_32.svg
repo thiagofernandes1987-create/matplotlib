@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:28:09.426438</dc:date>
+    <dc:date>2026-03-12T18:23:41.077728</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- $\frac{x_2888}{y}$ -->
-   <g transform="translate(177.78 30.12) scale(0.12 -0.12)">
+   <g transform="translate(177.84 30.18) scale(0.12 -0.12)">
     <defs>
      <path id="Cmmi10-3f" d="M 500 184 
 Q 613 97 819 97 
@@ -244,16 +244,16 @@ z
 " transform="scale(0.015625)"/>
     </defs>
     <use xlink:href="#Cmmi10-3f" transform="translate(6.25 45.373438) scale(0.7)"/>
-    <use xlink:href="#Cmr10-31" transform="translate(46.206055 34.597411) scale(0.49)"/>
-    <use xlink:href="#Cmr10-4d" transform="translate(74.815622 45.373438) scale(0.7)"/>
-    <use xlink:href="#Cmr10-4d" transform="translate(109.815622 45.373438) scale(0.7)"/>
-    <use xlink:href="#Cmr10-4d" transform="translate(144.815622 45.373438) scale(0.7)"/>
-    <use xlink:href="#Cmmi10-72" transform="translate(76.25 -24.55109) scale(0.7)"/>
-    <path d="M 6.25 22.097411 
-L 6.25 28.347411 
-L 179.815622 28.347411 
-L 179.815622 22.097411 
-L 6.25 22.097411 
+    <use xlink:href="#Cmr10-31" transform="translate(46.206055 34.873464) scale(0.49)"/>
+    <use xlink:href="#Cmr10-4d" transform="translate(74.710346 45.373438) scale(0.7)"/>
+    <use xlink:href="#Cmr10-4d" transform="translate(109.710346 45.373438) scale(0.7)"/>
+    <use xlink:href="#Cmr10-4d" transform="translate(144.710346 45.373438) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-72" transform="translate(76.25 -23.640406) scale(0.7)"/>
+    <path d="M 6.25 22.373464 
+L 6.25 28.623464 
+L 179.710346 28.623464 
+L 179.710346 22.373464 
+L 6.25 22.373464 
 z
 "/>
    </g>

@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:27:47.252149</dc:date>
+    <dc:date>2026-03-12T19:45:37.536844</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2072+gb1cf5d4866.d20260312, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- $dz/dt = \gamma x^2 + {\rm sin}(2\pi y+\phi)$ -->
-   <g transform="translate(112.92 31.26) scale(0.12 -0.12)">
+   <g transform="translate(112.92 31.198594) scale(0.12 -0.12)">
     <defs>
      <path id="DejaVuSerif-Italic-47" d="M 3841 4863 
 L 2897 0 
@@ -408,26 +408,26 @@ Q 1216 -656 453 -997
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#DejaVuSerif-Italic-47" transform="translate(0 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-Italic-5d" transform="translate(64.013672 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-12" transform="translate(116.699219 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-Italic-47" transform="translate(150.390625 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-Italic-57" transform="translate(214.404297 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-20" transform="translate(273.554688 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-Italic-32b" transform="translate(376.308594 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-Italic-5b" transform="translate(436.074219 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-15" transform="translate(496.709714 42.046875) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-e" transform="translate(562.806003 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-56" transform="translate(665.559909 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-4c" transform="translate(716.878268 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-51" transform="translate(748.86069 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-b" transform="translate(813.264987 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-15" transform="translate(852.278659 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-Italic-338" transform="translate(915.901706 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-Italic-5c" transform="translate(981.624362 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-e" transform="translate(1057.083346 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-Italic-34d" transform="translate(1159.837253 0.745321)"/>
-    <use xlink:href="#DejaVuSerif-c" transform="translate(1228.001315 0.745321)"/>
+    <use xlink:href="#DejaVuSerif-Italic-47" transform="translate(0 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-Italic-5d" transform="translate(64.013672 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-12" transform="translate(116.699219 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-Italic-47" transform="translate(150.390625 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-Italic-57" transform="translate(214.404297 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-20" transform="translate(273.554688 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-Italic-32b" transform="translate(376.308594 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-Italic-5b" transform="translate(436.074219 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-15" transform="translate(496.709827 42.046875) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-e" transform="translate(562.806019 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-56" transform="translate(665.559925 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-4c" transform="translate(716.878285 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-51" transform="translate(748.860706 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-b" transform="translate(813.265003 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-15" transform="translate(852.278675 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-Italic-338" transform="translate(915.901722 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-Italic-5c" transform="translate(981.624378 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-e" transform="translate(1057.083363 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-Italic-34d" transform="translate(1159.837269 0.746875)"/>
+    <use xlink:href="#DejaVuSerif-c" transform="translate(1228.001331 0.746875)"/>
    </g>
   </g>
  </g>

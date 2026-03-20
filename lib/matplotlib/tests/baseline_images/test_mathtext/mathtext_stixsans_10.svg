@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2025-07-11T18:20:11.588233</dc:date>
+    <dc:date>2026-03-12T19:45:26.288634</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1079+g8ff030e131, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2072+gb1cf5d4866.d20260312, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,9 +30,9 @@ z
   </g>
   <g id="text_1">
    <!-- $\{ \rm braces \}$ -->
-   <g transform="translate(167.82 30.31125) scale(0.12 -0.12)">
+   <g transform="translate(167.82 30.117188) scale(0.12 -0.12)">
     <defs>
-     <path id="STIXGeneral-Regular-7b" d="M 2240 -1088 
+     <path id="STIXGeneral-Regular-5e" d="M 2240 -1088 
 L 2240 -1158 
 Q 1702 -1152 1466 -998 
 Q 1184 -819 1184 -262 
@@ -57,7 +57,7 @@ Q 1658 -659 1782 -832
 Q 1907 -1005 2240 -1088 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Regular-1d5bb" d="M 909 4346 
+     <path id="STIXGeneral-Regular-a9e" d="M 909 4346 
 L 909 2650 
 Q 1261 2963 1728 2963 
 Q 2285 2963 2633 2572 
@@ -80,7 +80,7 @@ Q 1402 2509 1203 2358
 Q 1005 2208 909 1933 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Regular-1d5cb" d="M 2099 2413 
+     <path id="STIXGeneral-Regular-aae" d="M 2099 2413 
 L 1971 2413 
 Q 1907 2509 1722 2509 
 Q 1446 2509 1232 2240 
@@ -96,7 +96,7 @@ Q 1971 2963 2099 2861
 L 2099 2413 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Regular-1d5ba" d="M 2502 0 
+     <path id="STIXGeneral-Regular-a9d" d="M 2502 0 
 L 1958 0 
 L 1926 282 
 Q 1542 -64 973 -64 
@@ -125,7 +125,7 @@ Q 730 390 1101 390
 Q 1530 390 1933 845 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Regular-1d5bc" d="M 2349 1062 
+     <path id="STIXGeneral-Regular-a9f" d="M 2349 1062 
 L 2765 845 
 Q 2560 378 2221 154 
 Q 1907 -64 1485 -64 
@@ -145,7 +145,7 @@ Q 1152 390 1523 390
 Q 2042 390 2349 1062 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Regular-1d5be" d="M 2317 1069 
+     <path id="STIXGeneral-Regular-aa1" d="M 2317 1069 
 L 2739 845 
 Q 2496 358 2214 147 
 Q 1933 -64 1472 -64 
@@ -168,7 +168,7 @@ Q 1216 2509 1005 2349
 Q 794 2189 736 1875 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Regular-1d5cc" d="M 2112 2054 
+     <path id="STIXGeneral-Regular-aaf" d="M 2112 2054 
 L 2016 2054 
 Q 1837 2336 1657 2425 
 Q 1478 2515 1229 2515 
@@ -197,7 +197,7 @@ Q 1792 2963 2112 2624
 L 2112 2054 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Regular-7d" d="M 1888 3456 
+     <path id="STIXGeneral-Regular-60" d="M 1888 3456 
 L 1888 2323 
 Q 1888 1990 2000 1843 
 Q 2112 1696 2432 1600 
@@ -223,14 +223,14 @@ Q 1888 4013 1888 3456
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#STIXGeneral-Regular-7b" transform="translate(0 0.59375)"/>
-    <use xlink:href="#STIXGeneral-Regular-1d5bb" transform="translate(47.999954 0.59375)"/>
-    <use xlink:href="#STIXGeneral-Regular-1d5cb" transform="translate(97.599915 0.59375)"/>
-    <use xlink:href="#STIXGeneral-Regular-1d5ba" transform="translate(131.19989 0.59375)"/>
-    <use xlink:href="#STIXGeneral-Regular-1d5bc" transform="translate(175.999847 0.59375)"/>
-    <use xlink:href="#STIXGeneral-Regular-1d5be" transform="translate(221.599808 0.59375)"/>
-    <use xlink:href="#STIXGeneral-Regular-1d5cc" transform="translate(265.999771 0.59375)"/>
-    <use xlink:href="#STIXGeneral-Regular-7d" transform="translate(304.899734 0.59375)"/>
+    <use xlink:href="#STIXGeneral-Regular-5e" transform="translate(0 0.59375)"/>
+    <use xlink:href="#STIXGeneral-Regular-a9e" transform="translate(47.999954 0.59375)"/>
+    <use xlink:href="#STIXGeneral-Regular-aae" transform="translate(97.599915 0.59375)"/>
+    <use xlink:href="#STIXGeneral-Regular-a9d" transform="translate(131.19989 0.59375)"/>
+    <use xlink:href="#STIXGeneral-Regular-a9f" transform="translate(175.999847 0.59375)"/>
+    <use xlink:href="#STIXGeneral-Regular-aa1" transform="translate(221.599808 0.59375)"/>
+    <use xlink:href="#STIXGeneral-Regular-aaf" transform="translate(265.999771 0.59375)"/>
+    <use xlink:href="#STIXGeneral-Regular-60" transform="translate(304.899734 0.59375)"/>
    </g>
   </g>
  </g>

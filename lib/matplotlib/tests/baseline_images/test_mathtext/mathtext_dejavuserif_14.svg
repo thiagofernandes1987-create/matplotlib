@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:27:46.947903</dc:date>
+    <dc:date>2026-03-12T19:45:37.129450</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2072+gb1cf5d4866.d20260312, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- $x_2$ -->
-   <g transform="translate(182.76 30.31125) scale(0.12 -0.12)">
+   <g transform="translate(182.76 30.117188) scale(0.12 -0.12)">
     <defs>
      <path id="DejaVuSerif-Italic-5b" d="M 409 0 
 L 19 0 
@@ -78,7 +78,7 @@ z
 " transform="scale(0.015625)"/>
     </defs>
     <use xlink:href="#DejaVuSerif-Italic-5b" transform="translate(0 0.09375)"/>
-    <use xlink:href="#DejaVuSerif-15" transform="translate(56.396484 -14.906766) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-15" transform="translate(56.396484 -14.906201) scale(0.7)"/>
    </g>
   </g>
  </g>

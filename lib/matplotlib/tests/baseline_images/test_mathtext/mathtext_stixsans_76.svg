@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:27:42.534800</dc:date>
+    <dc:date>2026-03-12T19:45:30.132128</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2072+gb1cf5d4866.d20260312, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- testing$^{123}$ -->
-   <g transform="translate(161.64 31.08) scale(0.12 -0.12)">
+   <g transform="translate(161.64 30.898594) scale(0.12 -0.12)">
     <defs>
      <path id="DejaVuSans-57" d="M 1172 4494 
 L 1172 3500 
@@ -241,16 +241,16 @@ Q 838 3507 723 3149
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#DejaVuSans-57" transform="translate(0 0.035347)"/>
-    <use xlink:href="#DejaVuSans-48" transform="translate(39.208984 0.035347)"/>
-    <use xlink:href="#DejaVuSans-56" transform="translate(100.732422 0.035347)"/>
-    <use xlink:href="#DejaVuSans-57" transform="translate(152.832031 0.035347)"/>
-    <use xlink:href="#DejaVuSans-4c" transform="translate(192.041016 0.035347)"/>
-    <use xlink:href="#DejaVuSans-51" transform="translate(219.824219 0.035347)"/>
-    <use xlink:href="#DejaVuSans-4a" transform="translate(283.203125 0.035347)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc0" transform="translate(348.265078 41.607812) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(383.265046 41.607812) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-cc2" transform="translate(418.265014 41.607812) scale(0.7)"/>
+    <use xlink:href="#DejaVuSans-57" transform="translate(0 0.307812)"/>
+    <use xlink:href="#DejaVuSans-48" transform="translate(39.208984 0.307812)"/>
+    <use xlink:href="#DejaVuSans-56" transform="translate(100.732422 0.307812)"/>
+    <use xlink:href="#DejaVuSans-57" transform="translate(152.832031 0.307812)"/>
+    <use xlink:href="#DejaVuSans-4c" transform="translate(192.041016 0.307812)"/>
+    <use xlink:href="#DejaVuSans-51" transform="translate(219.824219 0.307812)"/>
+    <use xlink:href="#DejaVuSans-4a" transform="translate(283.203125 0.307812)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc0" transform="translate(348.254687 41.607813) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc1" transform="translate(383.254655 41.607813) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-cc2" transform="translate(418.254623 41.607813) scale(0.7)"/>
    </g>
   </g>
  </g>

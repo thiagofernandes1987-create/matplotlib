@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-03-01T22:41:04.266072</dc:date>
+    <dc:date>2026-03-12T18:23:40.726419</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1920+g7b52e93248, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- $f'\quad f'''(x)\quad ''/\mathrm{yr}$ -->
-   <g transform="translate(144.24 30.42) scale(0.12 -0.12)">
+   <g transform="translate(144.3 30.36) scale(0.12 -0.12)">
     <defs>
      <path id="Cmmi10-57" d="M 622 -1056 
 Q 741 -1147 909 -1147 
@@ -288,20 +288,20 @@ L 166 0
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#Cmmi10-57" transform="translate(0 0.490863)"/>
-    <use xlink:href="#Cmsy10-49" transform="translate(65.718118 42.865625) scale(0.7)"/>
-    <use xlink:href="#Cmmi10-57" transform="translate(190.832378 0.490863)"/>
-    <use xlink:href="#Cmsy10-49" transform="translate(256.550497 42.865625) scale(0.7)"/>
-    <use xlink:href="#Cmsy10-49" transform="translate(275.793661 42.865625) scale(0.7)"/>
-    <use xlink:href="#Cmsy10-49" transform="translate(295.036825 42.865625) scale(0.7)"/>
-    <use xlink:href="#Cmr10-77" transform="translate(320.150799 0.490863)"/>
-    <use xlink:href="#Cmmi10-3f" transform="translate(358.969158 0.490863)"/>
-    <use xlink:href="#Cmr10-44" transform="translate(416.049236 0.490863)"/>
-    <use xlink:href="#Cmsy10-49" transform="translate(558.977449 42.865625) scale(0.7)"/>
-    <use xlink:href="#Cmsy10-49" transform="translate(578.220613 42.865625) scale(0.7)"/>
-    <use xlink:href="#Cmmi10-62" transform="translate(603.334587 0.490863)"/>
-    <use xlink:href="#Cmr10-6b" transform="translate(653.334587 0.490863)"/>
-    <use xlink:href="#Cmr10-84" transform="translate(706.020134 0.490863)"/>
+    <use xlink:href="#Cmmi10-57" transform="translate(0 0.576391)"/>
+    <use xlink:href="#Cmsy10-49" transform="translate(65.666041 41.865625) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-57" transform="translate(190.629907 0.576391)"/>
+    <use xlink:href="#Cmsy10-49" transform="translate(256.295948 41.865625) scale(0.7)"/>
+    <use xlink:href="#Cmsy10-49" transform="translate(275.539112 41.865625) scale(0.7)"/>
+    <use xlink:href="#Cmsy10-49" transform="translate(294.782276 41.865625) scale(0.7)"/>
+    <use xlink:href="#Cmr10-77" transform="translate(319.745856 0.576391)"/>
+    <use xlink:href="#Cmmi10-3f" transform="translate(358.564215 0.576391)"/>
+    <use xlink:href="#Cmr10-44" transform="translate(415.644293 0.576391)"/>
+    <use xlink:href="#Cmsy10-49" transform="translate(558.46723 41.865625) scale(0.7)"/>
+    <use xlink:href="#Cmsy10-49" transform="translate(577.710394 41.865625) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-62" transform="translate(602.673973 0.576391)"/>
+    <use xlink:href="#Cmr10-6b" transform="translate(652.673973 0.576391)"/>
+    <use xlink:href="#Cmr10-84" transform="translate(705.35952 0.576391)"/>
    </g>
   </g>
  </g>

@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-03-01T22:41:07.747604</dc:date>
+    <dc:date>2026-03-12T18:23:43.441037</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1920+g7b52e93248, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -282,14 +282,14 @@ z
     <use xlink:href="#STIXGeneral-Regular-20" transform="translate(300.789795 -92.1875) scale(0.7)"/>
     <use xlink:href="#STIXGeneral-Regular-cc0" transform="translate(362.739752 -92.1875) scale(0.7)"/>
     <use xlink:href="#STIXGeneral-Italic-3d1" transform="translate(397.73972 0.353125)"/>
-    <use xlink:href="#STIXGeneral-Italic-3d9" transform="translate(442.539677 -14.745833) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3da" transform="translate(457.939667 -14.745833) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3d2" transform="translate(477.984496 0.353125)"/>
-    <use xlink:href="#STIXGeneral-Italic-3da" transform="translate(527.584456 -14.745833) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3db" transform="translate(545.364441 -14.745833) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3d3" transform="translate(579.339255 0.353125)"/>
-    <use xlink:href="#STIXGeneral-Italic-3db" transform="translate(624.939215 -14.745833) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-3d9" transform="translate(656.649185 -14.745833) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3d9" transform="translate(442.539677 -14.646875) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3da" transform="translate(457.939667 -14.646875) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3d2" transform="translate(477.969652 0.353125)"/>
+    <use xlink:href="#STIXGeneral-Italic-3da" transform="translate(527.569612 -14.646875) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3db" transform="translate(545.349597 -14.646875) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3d3" transform="translate(579.309567 0.353125)"/>
+    <use xlink:href="#STIXGeneral-Italic-3db" transform="translate(624.909528 -14.646875) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-3d9" transform="translate(656.619498 -14.646875) scale(0.7)"/>
    </g>
   </g>
  </g>

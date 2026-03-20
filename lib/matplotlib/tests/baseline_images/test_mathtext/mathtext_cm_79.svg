@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:28:11.765989</dc:date>
+    <dc:date>2026-03-12T18:23:43.040441</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -227,24 +227,24 @@ Q 1325 25 1600 25
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#Cmmi10-1d" transform="translate(0 1.310958)"/>
-    <use xlink:href="#Cmmi10-3f" transform="translate(66.316598 43.18572) scale(0.7)"/>
-    <use xlink:href="#Cmr10-64" transform="translate(118.393463 35.185958) scale(0.7)"/>
-    <use xlink:href="#Cmr10-31" transform="translate(118.393463 -30.190605) scale(0.7)"/>
-    <use xlink:href="#Cmmi10-3f" transform="translate(163.75303 54.06875) scale(0.7)"/>
-    <use xlink:href="#Cmr10-28" transform="translate(163.75303 -33.783362) scale(0.7)"/>
-    <path d="M 0 63.592208 
-L 0 69.842208 
-L 62.207031 69.842208 
-L 62.207031 63.592208 
-L 0 63.592208 
+    <use xlink:href="#Cmmi10-1d" transform="translate(0 0.594775)"/>
+    <use xlink:href="#Cmmi10-3f" transform="translate(66.211322 42.098437) scale(0.7)"/>
+    <use xlink:href="#Cmr10-64" transform="translate(118.137792 34.469775) scale(0.7)"/>
+    <use xlink:href="#Cmr10-31" transform="translate(118.137792 -30.906787) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-3f" transform="translate(163.392083 54.06875) scale(0.7)"/>
+    <use xlink:href="#Cmr10-28" transform="translate(163.392083 -34.4068) scale(0.7)"/>
+    <path d="M 0 62.876025 
+L 0 69.126025 
+L 62.207031 69.126025 
+L 62.207031 62.876025 
+L 0 62.876025 
 z
 "/>
-    <path d="M 118.393463 22.685958 
-L 118.393463 28.935958 
-L 153.393463 28.935958 
-L 153.393463 22.685958 
-L 118.393463 22.685958 
+    <path d="M 118.137792 21.969775 
+L 118.137792 28.219775 
+L 153.137792 28.219775 
+L 153.137792 21.969775 
+L 118.137792 21.969775 
 z
 "/>
    </g>

@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:27:50.451515</dc:date>
+    <dc:date>2026-03-12T18:23:45.163364</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -148,11 +148,11 @@ Q 822 1097 822 938
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#DejaVuSerif-b" transform="translate(0 0.509383)"/>
-    <use xlink:href="#DejaVuSerif-Italic-3b" transform="translate(39.013672 0.509383)"/>
-    <use xlink:href="#DejaVuSerif-c" transform="translate(110.205078 0.509383)"/>
-    <use xlink:href="#DejaVuSerif-Italic-45" transform="translate(150.127109 41.810938) scale(0.7)"/>
-    <use xlink:href="#DejaVuSerif-Italic-44" transform="translate(150.127109 -30.391779) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-b" transform="translate(0 0.510938)"/>
+    <use xlink:href="#DejaVuSerif-Italic-3b" transform="translate(39.013672 0.510938)"/>
+    <use xlink:href="#DejaVuSerif-c" transform="translate(110.205078 0.510938)"/>
+    <use xlink:href="#DejaVuSerif-Italic-45" transform="translate(150.127075 41.810938) scale(0.7)"/>
+    <use xlink:href="#DejaVuSerif-Italic-44" transform="translate(150.127075 -30.389062) scale(0.7)"/>
    </g>
   </g>
  </g>

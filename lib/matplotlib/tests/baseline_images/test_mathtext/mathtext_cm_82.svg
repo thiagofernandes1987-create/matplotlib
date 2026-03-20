@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:28:11.960017</dc:date>
+    <dc:date>2026-03-12T18:23:42.185762</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- $\dfrac{\$100.00}{y}$ -->
-   <g transform="translate(168.54 30.24) scale(0.12 -0.12)">
+   <g transform="translate(168.54 30.18) scale(0.12 -0.12)">
     <defs>
      <path id="Cmr10-63" d="M 1484 -359 
 L 1484 -63 
@@ -224,19 +224,19 @@ Q 544 -916 538 -916
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#Cmr10-63" transform="translate(6.25 70)"/>
-    <use xlink:href="#Cmr10-64" transform="translate(56.25 70)"/>
-    <use xlink:href="#Cmr10-28" transform="translate(106.25 70)"/>
-    <use xlink:href="#Cmr10-28" transform="translate(156.25 70)"/>
-    <use xlink:href="#Cmmi10-33" transform="translate(206.25 70)"/>
-    <use xlink:href="#Cmr10-28" transform="translate(233.935547 70)"/>
-    <use xlink:href="#Cmr10-28" transform="translate(283.935547 70)"/>
-    <use xlink:href="#Cmmi10-72" transform="translate(145.25 -69.827936)"/>
-    <path d="M 6.25 22.44561 
-L 6.25 28.69561 
-L 333.935547 28.69561 
-L 333.935547 22.44561 
-L 6.25 22.44561 
+    <use xlink:href="#Cmr10-63" transform="translate(6.25 68)"/>
+    <use xlink:href="#Cmr10-64" transform="translate(56.25 68)"/>
+    <use xlink:href="#Cmr10-28" transform="translate(106.25 68)"/>
+    <use xlink:href="#Cmr10-28" transform="translate(156.25 68)"/>
+    <use xlink:href="#Cmmi10-33" transform="translate(206.25 68)"/>
+    <use xlink:href="#Cmr10-28" transform="translate(233.935547 68)"/>
+    <use xlink:href="#Cmr10-28" transform="translate(283.935547 68)"/>
+    <use xlink:href="#Cmmi10-72" transform="translate(145.25 -68.245918)"/>
+    <path d="M 6.25 22.224205 
+L 6.25 28.474205 
+L 333.935547 28.474205 
+L 333.935547 22.224205 
+L 6.25 22.224205 
 z
 "/>
    </g>

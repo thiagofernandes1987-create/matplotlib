@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-03-02T17:29:57.027185</dc:date>
+    <dc:date>2026-03-12T19:46:16.994199</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1957+gd3c7515ee5, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2072+gb1cf5d4866.d20260312, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -286,19 +286,19 @@ L 468 388.8
     </g>
    </g>
    <g id="patch_7">
-    <path d="M 209.084514 138.258936 
-Q 215.771009 301.406929 377.36372 302.38052 
+    <path d="M 209.098936 138.903388 
+Q 215.94555 301.410828 377.365831 302.380582 
 " style="fill: none; stroke: #ffffff; stroke-width: 5; stroke-linecap: round"/>
-    <path d="M 209.084514 138.258936 
-Q 215.771009 301.406929 377.36372 302.38052 
+    <path d="M 209.098936 138.903388 
+Q 215.94555 301.410828 377.365831 302.380582 
 " style="fill: none; stroke: #000000; stroke-width: 2; stroke-linecap: round"/>
-    <path d="M 369.387965 298.332394 
-L 377.36372 302.38052 
-L 369.339766 306.332248 
+    <path d="M 369.390006 298.332594 
+L 377.365831 302.380582 
+L 369.341946 306.33245 
 " style="fill: none; stroke: #ffffff; stroke-width: 5; stroke-linecap: round"/>
-    <path d="M 369.387965 298.332394 
-L 377.36372 302.38052 
-L 369.339766 306.332248 
+    <path d="M 369.390006 298.332594 
+L 377.365831 302.380582 
+L 369.341946 306.33245 
 " style="fill: none; stroke: #000000; stroke-width: 2; stroke-linecap: round"/>
    </g>
    <g id="text_1">

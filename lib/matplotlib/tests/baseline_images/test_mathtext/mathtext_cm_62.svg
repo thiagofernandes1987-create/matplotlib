@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-02-06T03:28:10.997588</dc:date>
+    <dc:date>2026-03-12T18:23:42.535922</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.0.dev1856+ga22069c80c, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0.dev2071+g094de868c8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -30,7 +30,7 @@ z
   </g>
   <g id="text_1">
    <!-- ${y}_{3}^{\prime \prime \prime }$ -->
-   <g transform="translate(181.56 30.06) scale(0.12 -0.12)">
+   <g transform="translate(181.56 29.94) scale(0.12 -0.12)">
     <defs>
      <path id="Cmmi10-72" d="M 538 -916 
 Q 672 -1147 1006 -1147 
@@ -160,11 +160,11 @@ L 609 494
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#Cmmi10-72" transform="translate(0 0.490863)"/>
-    <use xlink:href="#Cmsy10-49" transform="translate(60.335696 42.865625) scale(0.7)"/>
-    <use xlink:href="#Cmsy10-49" transform="translate(79.57886 42.865625) scale(0.7)"/>
-    <use xlink:href="#Cmsy10-49" transform="translate(98.822025 42.865625) scale(0.7)"/>
-    <use xlink:href="#Cmr10-6e" transform="translate(49.023438 -28.760937) scale(0.7)"/>
+    <use xlink:href="#Cmmi10-72" transform="translate(0 0.576391)"/>
+    <use xlink:href="#Cmsy10-49" transform="translate(60.283619 41.865625) scale(0.7)"/>
+    <use xlink:href="#Cmsy10-49" transform="translate(79.526783 41.865625) scale(0.7)"/>
+    <use xlink:href="#Cmsy10-49" transform="translate(98.769947 41.865625) scale(0.7)"/>
+    <use xlink:href="#Cmr10-6e" transform="translate(49.023438 -29.760937) scale(0.7)"/>
    </g>
   </g>
  </g>
