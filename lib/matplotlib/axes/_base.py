@@ -612,21 +612,28 @@ class _AxesBase(martist.Artist):
 
     def __str__(self):
         return "{0}({1[0]:g},{1[1]:g};{1[2]:g}x{1[3]:g})".format(
-            type(self).__name__, self._position.bounds)
+            type(self).__name__, self._position.bounds
+        )
 
-    def __init__(self, fig,
-                 *args,
-                 facecolor=None,  # defaults to rc axes.facecolor
-                 frameon=True,
-                 sharex=None,  # use Axes instance's xaxis info
-                 sharey=None,  # use Axes instance's yaxis info
-                 label='',
-                 xscale=None,
-                 yscale=None,
-                 box_aspect=None,
-                 forward_navigation_events="auto",
-                 **kwargs
-                 ):
+    def set_zorder(self, level):
+        super().set_zorder(level)
+        self._update_twinned_axes_patch_visibility()
+
+    def __init__(
+        self,
+        fig,
+        *args,
+        facecolor=None,  # defaults to rc axes.facecolor
+        frameon=True,
+        sharex=None,  # use Axes instance's xaxis info
+        sharey=None,  # use Axes instance's yaxis info
+        label="",
+        xscale=None,
+        yscale=None,
+        box_aspect=None,
+        forward_navigation_events="auto",
+        **kwargs,
+    ):
         """
         Build an Axes in a figure.
 
@@ -3316,6 +3323,7 @@ class _AxesBase(martist.Artist):
         b : bool
         """
         self._frameon = b
+        self._update_twinned_axes_patch_visibility()
         self.stale = True
 
     def get_axisbelow(self):
@@ -4680,12 +4688,36 @@ class _AxesBase(martist.Artist):
             bbox = a.get_tightbbox(renderer)
             if bbox is not None and bbox._is_finite():
                 bb.append(bbox)
-        return mtransforms.Bbox.union(
-            [b for b in bb if b.width != 0 or b.height != 0])
+        return mtransforms.Bbox.union([b for b in bb if b.width != 0 or b.height != 0])
 
-    def _make_twin_axes(self, *args, **kwargs):
+    def _update_twinned_axes_patch_visibility(self):
+        """
+        Update patch visibility for a group of twinned Axes.
+
+        Only the bottom-most Axes in the group (lowest zorder, breaking ties by
+        creation/insertion order) has a visible background patch.
+        """
+        if self not in self._twinned_axes:
+            return
+        twinned = list(self._twinned_axes.get_siblings(self))
+        if not twinned:
+            return
+        fig = self.get_figure(root=False)
+        fig_axes = fig.axes if fig is not None else []
+        insertion_order = {ax: idx for idx, ax in enumerate(fig_axes)}
+
+        twinned.sort(
+            key=lambda ax: (ax.get_zorder(), insertion_order.get(ax, len(fig_axes)))
+        )
+        bottom = twinned[0]
+        for ax in twinned:
+            patch = getattr(ax, "patch", None)
+            if patch is not None:
+                patch.set_visible((ax is bottom) and ax.get_frame_on())
+
+    def _make_twin_axes(self, *args, delta_zorder=0.0, **kwargs):
         """Make a twinx Axes of self. This is used for twinx and twiny."""
-        if 'sharex' in kwargs and 'sharey' in kwargs:
+        if "sharex" in kwargs and "sharey" in kwargs:
             # The following line is added in v2.2 to avoid breaking Seaborn,
             # which currently uses this internal API.
             if kwargs["sharex"] is not self and kwargs["sharey"] is not self:
@@ -4695,17 +4727,20 @@ class _AxesBase(martist.Artist):
             twin = self.get_figure(root=False).add_subplot(ss, *args, **kwargs)
         else:
             twin = self.get_figure(root=False).add_axes(
-                self.get_position(True), *args, **kwargs,
-                axes_locator=_TransformedBoundsLocator(
-                    [0, 0, 1, 1], self.transAxes))
-        self.set_adjustable('datalim')
-        twin.set_adjustable('datalim')
-        twin.set_zorder(self.zorder)
+                self.get_position(True),
+                *args,
+                **kwargs,
+                axes_locator=_TransformedBoundsLocator([0, 0, 1, 1], self.transAxes),
+            )
+        self.set_adjustable("datalim")
+        twin.set_adjustable("datalim")
+        twin.set_zorder(self.get_zorder() + delta_zorder)
 
         self._twinned_axes.join(self, twin)
+        self._update_twinned_axes_patch_visibility()
         return twin
 
-    def twinx(self, axes_class=None, **kwargs):
+    def twinx(self, axes_class=None, *, delta_zorder=0.0, **kwargs):
         """
         Create a twin Axes sharing the xaxis.
 
@@ -4726,6 +4761,12 @@ class _AxesBase(martist.Artist):
 
             .. versionadded:: 3.11
 
+        delta_zorder : float, default: 0
+            A zorder offset for the twin Axes, relative to the original Axes.
+            The twin's zorder is set to ``self.get_zorder() + delta_zorder``.
+            By default (*delta_zorder* is 0), the twin has the same zorder as
+            the original Axes.
+
         kwargs : dict
             The keyword arguments passed to `.Figure.add_subplot` or `.Figure.add_axes`.
 
@@ -4743,18 +4784,17 @@ class _AxesBase(martist.Artist):
         """
         if axes_class:
             kwargs["axes_class"] = axes_class
-        ax2 = self._make_twin_axes(sharex=self, **kwargs)
+        ax2 = self._make_twin_axes(sharex=self, delta_zorder=delta_zorder, **kwargs)
         ax2.yaxis.tick_right()
-        ax2.yaxis.set_label_position('right')
-        ax2.yaxis.set_offset_position('right')
+        ax2.yaxis.set_label_position("right")
+        ax2.yaxis.set_offset_position("right")
         ax2.set_autoscalex_on(self.get_autoscalex_on())
         self.yaxis.tick_left()
         ax2.xaxis.set_visible(False)
-        ax2.patch.set_visible(False)
         ax2.xaxis.units = self.xaxis.units
         return ax2
 
-    def twiny(self, axes_class=None, **kwargs):
+    def twiny(self, axes_class=None, *, delta_zorder=0.0, **kwargs):
         """
         Create a twin Axes sharing the yaxis.
 
@@ -4775,6 +4815,12 @@ class _AxesBase(martist.Artist):
 
             .. versionadded:: 3.11
 
+        delta_zorder : float, default: 0
+            A zorder offset for the twin Axes, relative to the original Axes.
+            The twin's zorder is set to ``self.get_zorder() + delta_zorder``.
+            By default (*delta_zorder* is 0), the twin has the same zorder as
+            the original Axes.
+
         kwargs : dict
             The keyword arguments passed to `.Figure.add_subplot` or `.Figure.add_axes`.
 
@@ -4792,13 +4838,12 @@ class _AxesBase(martist.Artist):
         """
         if axes_class:
             kwargs["axes_class"] = axes_class
-        ax2 = self._make_twin_axes(sharey=self, **kwargs)
+        ax2 = self._make_twin_axes(sharey=self, delta_zorder=delta_zorder, **kwargs)
         ax2.xaxis.tick_top()
-        ax2.xaxis.set_label_position('top')
+        ax2.xaxis.set_label_position("top")
         ax2.set_autoscaley_on(self.get_autoscaley_on())
         self.xaxis.tick_bottom()
         ax2.yaxis.set_visible(False)
-        ax2.patch.set_visible(False)
         ax2.yaxis.units = self.yaxis.units
         return ax2
 
