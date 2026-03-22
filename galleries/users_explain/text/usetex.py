@@ -165,3 +165,5 @@ Troubleshooting
 .. _underscore: https://ctan.org/pkg/underscore
 .. _Xpdf: http://www.xpdfreader.com/
 """
+# sphinx_gallery_thumbnail_path = (
+#     'gallery/text_labels_and_annotations/images/sphx_glr_tex_demo_001.png')

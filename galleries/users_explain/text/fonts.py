@@ -29,22 +29,22 @@ which are explained later in the guide):
 
 .. table:: Types of Fonts
 
-  +--------------------------+----------------------------+-------------------------------+
-  | Type 1 (PDF with usetex) | Type 3 (PDF/PS)            | TrueType (PDF) / Type 42 (PS) |
-  +==========================+============================+===============================+
-  | Old font types introduced by Adobe.                   | Newer font type introduced by |
-  |                                                       | Apple; commonly used today.   |
-  +--------------------------+----------------------------+-------------------------------+
-  | Restricted subset of     | Full PostScript language,  | Includes a virtual machine    |
-  | PostScript, charstrings  | allows embedding arbitrary | that can execute code.        |
-  | are in bytecode.         | code.                      |                               |
-  +--------------------------+----------------------------+-------------------------------+
-  | Supports font hinting.   | Does not support font      | Supports font hinting,        |
-  |                          | hinting.                   | through the virtual machine.  |
-  +--------------------------+----------------------------+-------------------------------+
-  | Subsetted by code in     | Subsetted via external module                              |
-  | `matplotlib._type1font`. | `fontTools <https://github.com/fonttools/fonttools>`__.    |
-  +--------------------------+----------------------------+-------------------------------+
+  +------------------------+--------------------------+-----------------------------+
+  | Type 1 (PDF usetex)    | Type 3 (PDF/PS)          | TrueType (PDF) / Type 42 PS |
+  +========================+==========================+=============================+
+  | Old font types introduced by Adobe.               | Newer font type introduced  |
+  |                                                   | by Apple; commonly used.    |
+  +------------------------+--------------------------+-----------------------------+
+  | Restricted subset of   | Full PostScript language,| Includes a virtual machine  |
+  | PostScript,            | allows embedding         | that can execute code.      |
+  | charstrings in bytecode| arbitrary code.          |                             |
+  +------------------------+--------------------------+-----------------------------+
+  | Supports font hinting. | Does not support font    | Supports font hinting, via  |
+  |                        | hinting.                 | the virtual machine.        |
+  +------------------------+--------------------------+-----------------------------+
+  | Subsetted by code in   | Subsetted via external module                          |
+  | `_type1font`.          | `fontTools <https://github.com/fonttools/fonttools>`__. |
+  +------------------------+--------------------------+-----------------------------+
 
 .. note::
 
@@ -155,32 +155,25 @@ path to the font on the filesystem.
 Font fallback
 -------------
 
-There is no font that covers the entire Unicode space thus it is possible for the
-users to require a mix of glyphs that cannot be satisfied from a single font.
-While it has been possible to use multiple fonts within a Figure, on distinct
-`.Text` instances, it was not previous possible to use multiple fonts in the
-same `.Text` instance (as a web browser does).  As of Matplotlib 3.6 the Agg,
-SVG, PDF, and PS backends will "fallback" through multiple fonts in a single
-`.Text` instance:
-
-.. plot::
-   :include-source:
-   :caption: The string "There are 几个汉字 in between!" rendered with 2 fonts.
-
-   fig, ax = plt.subplots()
-   ax.text(
-       .5, .5, "There are 几个汉字 in between!",
-       family=['DejaVu Sans', 'Noto Sans CJK JP', 'Noto Sans TC'],
-       ha='center'
-   )
-
-Internally this is implemented by setting The "font family" on
-`.FontProperties` objects to a list of font families.  A (currently)
-private API extracts a list of paths to all of the fonts found and then
-constructs a single `.ft2font.FT2Font` object that is aware of all of the fonts.
-Each glyph of the string is rendered using the first font in the list that
-contains that glyph.
-
-A majority of this work was done by Aitik Gupta supported by Google Summer of
-Code 2021.
+As of Matplotlib 3.6 the Agg, SVG, PDF, and PS backends will "fallback" through multiple fonts in a single `.Text` instance. For example, the string "There are 几个汉字 in between!" is rendered with 2 fonts:
 """  # noqa: E501
+
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots()
+ax.text(
+    .5, .5, "There are 几个汉字 in between!",
+    family=['DejaVu Sans', 'Noto Sans CJK JP', 'Noto Sans TC'],
+    ha='center'
+)
+
+# %%
+# Internally this is implemented by setting The "font family" on
+# `.FontProperties` objects to a list of font families.  A (currently)
+# private API extracts a list of paths to all of the fonts found and then
+# constructs a single `.ft2font.FT2Font` object that is aware of all of the fonts.
+# Each glyph of the string is rendered using the first font in the list that
+# contains that glyph.
+#
+# A majority of this work was done by Aitik Gupta supported by Google Summer of
+# Code 2021.
