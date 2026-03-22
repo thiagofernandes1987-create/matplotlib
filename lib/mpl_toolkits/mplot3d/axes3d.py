@@ -337,6 +337,15 @@ class Axes3D(Axes):
         self.set_adjustable(adjustable)
         self._aspect = aspect
 
+        if aspect == "auto":
+            if self._adjustable == "datalim":
+                return
+            self.set_box_aspect(None)
+            self._unstale_viewLim()
+            self.autoscale_view()
+
+            return
+
         if aspect in ('equal', 'equalxy', 'equalxz', 'equalyz'):
             ax_indices = self._equal_aspect_axis_indices(aspect)
 
