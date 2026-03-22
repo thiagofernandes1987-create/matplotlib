@@ -73,6 +73,27 @@ def test_axis_positions():
         ax.set(xlabel='x', ylabel='y', zlabel='z', title=title)
 
 
+def test_set_aspect_auto_after_equal_draw():
+
+    fig = plt.figure()
+    ax = fig.add_subplot(projection='3d')
+
+    ax.set_aspect("auto")
+    fig.canvas.draw()
+    initial_limits = ax.get_w_lims()
+
+    ax.set_aspect("equal")
+    fig.canvas.draw()
+
+    ax.set_aspect("auto")
+    fig.canvas.draw()
+
+    new_limits = ax.get_w_lims()
+
+    assert np.allclose(initial_limits, new_limits)
+    assert ax.get_aspect() == "auto"
+
+
 @mpl3d_image_comparison(['aspects.png'], remove_text=False, style='mpl20')
 def test_aspects():
     aspects = ('auto', 'equal', 'equalxy', 'equalyz', 'equalxz', 'equal')
