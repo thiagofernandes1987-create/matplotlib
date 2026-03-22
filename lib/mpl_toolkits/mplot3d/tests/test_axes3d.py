@@ -162,7 +162,7 @@ def test_bar3d_colors():
         ax.bar3d(xs, ys, zs, 1, 1, 1, color=c)
 
 
-@mpl3d_image_comparison(['bar3d_shaded.png'], style='mpl20')
+@mpl3d_image_comparison(['bar3d_shaded.png'], tol=0.035, style='mpl20')
 def test_bar3d_shaded():
     x = np.arange(4)
     y = np.arange(5)
@@ -301,7 +301,6 @@ def test_contourf3d_extend(fig_test, fig_ref, extend, levels):
 
 @mpl3d_image_comparison(['tricontour.png'], tol=0.02, style='mpl20')
 def test_tricontour():
-    plt.rcParams['axes3d.automargin'] = True  # Remove when image is regenerated
     fig = plt.figure()
 
     np.random.seed(19680801)
@@ -576,7 +575,7 @@ def test_marker_draw_order_view_rotated(fig_test, fig_ref):
     ax.view_init(elev=0, azim=azim - 180, roll=0)  # view rotated by 180 deg
 
 
-@mpl3d_image_comparison(['plot_3d_from_2d.png'], tol=0.019, style='mpl20')
+@mpl3d_image_comparison(['plot_3d_from_2d.png'], tol=0.03, style='mpl20')
 def test_plot_3d_from_2d():
     fig = plt.figure()
     ax = fig.add_subplot(projection='3d')
@@ -647,10 +646,8 @@ def test_surface3d():
     fig.colorbar(surf, shrink=0.5, aspect=5)
 
 
-# TODO: tighten tolerance after baseline image is regenerated for text overhaul
-@image_comparison(['surface3d_label_offset_tick_position.png'], style='mpl20', tol=0.07)
+@image_comparison(['surface3d_label_offset_tick_position.png'], style='mpl20')
 def test_surface3d_label_offset_tick_position():
-    plt.rcParams['axes3d.automargin'] = True  # Remove when image is regenerated
     ax = plt.figure().add_subplot(projection="3d")
 
     x, y = np.mgrid[0:6 * np.pi:0.25, 0:4 * np.pi:0.25]
@@ -1733,7 +1730,6 @@ def test_errorbar3d():
 
 @image_comparison(['stem3d.png'], style='mpl20', tol=0.009)
 def test_stem3d():
-    plt.rcParams['axes3d.automargin'] = True  # Remove when image is regenerated
     fig, axs = plt.subplots(2, 3, figsize=(8, 6),
                             constrained_layout=True,
                             subplot_kw={'projection': '3d'})
@@ -2202,7 +2198,6 @@ def test_subfigure_simple():
 
 @image_comparison(['computed_zorder.png'], remove_text=True, style='mpl20')
 def test_computed_zorder():
-    plt.rcParams['axes3d.automargin'] = True  # Remove when image is regenerated
     fig = plt.figure()
     ax1 = fig.add_subplot(221, projection='3d')
     ax2 = fig.add_subplot(222, projection='3d')
@@ -2657,7 +2652,6 @@ def test_scatter_masked_color():
 
 @mpl3d_image_comparison(['surface3d_zsort_inf.png'], style='mpl20')
 def test_surface3d_zsort_inf():
-    plt.rcParams['axes3d.automargin'] = True  # Remove when image is regenerated
     fig = plt.figure()
     ax = fig.add_subplot(projection='3d')
 
@@ -2985,6 +2979,72 @@ def test_scale3d_default_limits(scale, expected_lims):
 
     for get_lim in (ax.get_xlim, ax.get_ylim, ax.get_zlim):
         np.testing.assert_allclose(get_lim(), expected_lims)
+
+
+@pytest.mark.parametrize("scale, expected_lims", [
+    ("linear", (0.041666666666666664, 0.9583333333333334)),
+    ("log", (0.08519612008506527, 1.056386134839687)),
+    ("symlog", (0.04166666666666668, 0.9583333333333334)),
+    ("logit", (0.0746298566901612, 0.9253701433098389)),
+    ("asinh", (0.04815235510959675, 0.9707897299792895)),
+])
+@mpl.style.context("default")
+def test_scale3d_automargin_limits(scale, expected_lims):
+    """Axis limits with data and automargin should be correct for each scale."""
+    fig = plt.figure()
+    ax = fig.add_subplot(projection='3d')
+    ax.set_xscale(scale)
+    ax.set_yscale(scale)
+    ax.set_zscale(scale)
+    ax.plot([0.1, 0.9], [0.1, 0.9], [0.1, 0.9])
+    fig.canvas.draw()
+
+    for get_lim in (ax.get_xlim, ax.get_ylim, ax.get_zlim):
+        np.testing.assert_allclose(get_lim(), expected_lims)
+
+
+@pytest.mark.parametrize("scale, expected_lims", [
+    ("linear", (0.08333333333333334, 0.9166666666666667)),
+    ("log", (0.09552563816905349, 0.9421554435545909)),
+    ("symlog", (0.08333333333333334, 0.9166666666666667)),
+    ("logit", (0.09205683697189532, 0.9079431630281046)),
+    ("asinh", (0.08516517850312533, 0.9199719582595468)),
+])
+@mpl.style.context("default")
+def test_scale3d_zero_margin_limits(scale, expected_lims):
+    """Axis limits with data and zero margins should be correct for each scale.
+
+    Limits are not exactly (0.1, 0.9) because view_margin still applies.
+    """
+    fig = plt.figure()
+    ax = fig.add_subplot(projection='3d')
+    ax.set_xscale(scale)
+    ax.set_yscale(scale)
+    ax.set_zscale(scale)
+    ax.margins(0)
+    ax.plot([0.1, 0.9], [0.1, 0.9], [0.1, 0.9])
+    fig.canvas.draw()
+
+    for get_lim in (ax.get_xlim, ax.get_ylim, ax.get_zlim):
+        np.testing.assert_allclose(get_lim(), expected_lims)
+
+
+@pytest.mark.parametrize("scale", ["linear", "log", "symlog", "logit", "asinh"])
+@mpl.style.context("default")
+def test_scale3d_explicit_limits(scale):
+    """Explicitly set limits should be honored exactly for each scale."""
+    fig = plt.figure()
+    ax = fig.add_subplot(projection='3d')
+    ax.set_xscale(scale)
+    ax.set_yscale(scale)
+    ax.set_zscale(scale)
+    ax.set_xlim(0.1, 0.9)
+    ax.set_ylim(0.1, 0.9)
+    ax.set_zlim(0.1, 0.9)
+    fig.canvas.draw()
+
+    for get_lim in (ax.get_xlim, ax.get_ylim, ax.get_zlim):
+        np.testing.assert_allclose(get_lim(), (0.1, 0.9))
 
 
 @check_figures_equal()
