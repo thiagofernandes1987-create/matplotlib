@@ -2190,6 +2190,149 @@ class Axes3D(Axes):
     text3D = text
     text2D = Axes.text
 
+    def annotate(self, text, xy, xytext=None, xycoords='data', textcoords=None,
+                 arrowprops=None, annotation_clip=None, *, axlim_clip=False,
+                 **kwargs):
+        """
+        Annotate the point *xy* with text *text*.
+
+        This is the 3D counterpart of `.Axes.annotate`.  The main difference is
+        that when *xycoords* is ``'data'``, *xy* may be a 3-tuple *(x, y, z)* in
+        3D data coordinates.  In that case, the annotated point is projected
+        during draws, so the annotation follows rotations and zooming of the 3D
+        view.  An ``Annotation3D`` is returned.
+
+        If *xy* is a 2-tuple *(x, y)*, the annotation behaves like the 2D
+        version: the coordinates are interpreted in the (already projected)
+        coordinate system determined by *xycoords*, and the annotation does not
+        reproject with view changes.
+
+        Similarly, when the text position is specified in data coordinates
+        (``textcoords='data'`` or `None` with *xycoords* ``'data'``), *xytext*
+        may be a 3-tuple *(x, y, z)*.  In that case, the text position is also
+        projected during draws, and a
+        ``Annotation3D`` is returned.
+
+        Parameters
+        ----------
+        text : str
+            The text of the annotation.
+        xy : (float, float) or (float, float, float)
+            The point to annotate.
+
+            - If a 2-tuple, interpreted like `.Axes.annotate` in the coordinate
+              system given by *xycoords*.
+            - If a 3-tuple, only supported when *xycoords* is ``'data'`` and
+              interpreted as 3D data coordinates.
+        xytext : (float, float) or (float, float, float), optional
+            The position to place the text at.
+
+            - If a 2-tuple, interpreted like `.Axes.annotate` according to
+              *textcoords*.
+            - If a 3-tuple, only supported when the text position is in data
+              coordinates (``textcoords='data'`` or `None` with *xycoords*
+              ``'data'``), and interpreted as 3D data coordinates.
+        xycoords : single or two-tuple of str or `.Artist` or `.Transform` or \
+callable, default: 'data'
+            The coordinate system that *xy* is given in.
+
+            See `.Annotation` for a full description of supported values.
+
+            Notes for 3D
+                3-tuple *xy* is only supported when ``xycoords='data'``.
+        textcoords : single or two-tuple of str or `.Artist` or `.Transform` \
+or callable, default: value of *xycoords*
+            The coordinate system that *xytext* is given in.
+
+            See `.Annotation` for a full description of supported values.  In
+            addition to all *xycoords* values, the following strings are
+            accepted:
+
+            - ``'offset points'``: Offset, in points, from the *xy* value.
+            - ``'offset pixels'``: Offset, in pixels, from the *xy* value.
+            - ``'offset fontsize'``: Offset, relative to fontsize, from the
+              *xy* value.
+
+            Notes for 3D
+                3-tuple *xytext* is only supported when the text position is
+                specified in data coordinates (``textcoords='data'`` or `None`
+                with ``xycoords='data'``).
+        arrowprops : dict, optional
+            The properties used to draw a `.FancyArrowPatch` arrow between the
+            positions *xy* and *xytext*.  If *None*, no arrow is drawn.
+
+            See `.Annotation` for supported keys.
+        annotation_clip : bool or None, default: None
+            Whether to clip (i.e. not draw) the annotation when the annotated
+            point *xy* is outside the Axes area.
+
+            - If *True*, the annotation will be clipped when *xy* is outside
+              the Axes.
+            - If *False*, the annotation will always be drawn.
+            - If *None*, the annotation will be clipped when *xy* is outside
+              the Axes and *xycoords* is ``'data'``.
+        axlim_clip : bool, default: False
+            Whether to hide the annotation when its 3D anchor is outside the
+            axes view limits.
+        **kwargs
+            Additional keyword arguments are forwarded to `.Annotation`.
+
+        Returns
+        -------
+        `.Annotation` or ``Annotation3D``
+            The created annotation.
+
+            If *xy* is a 3-tuple, or if *xytext* is a 3-tuple with the text
+            position specified in data coordinates, then an
+            ``Annotation3D`` is returned and the 3D
+            position(s) are reprojected during draws.
+
+        Raises
+        ------
+        ValueError
+            If a 3-tuple *xy* is passed with *xycoords* not equal to ``'data'``,
+            or if a 3-tuple *xytext* is passed with the text position not in
+            data coordinates.
+        """
+        xyz = None
+        try:
+            if len(xy) == 3:
+                if xycoords != 'data':
+                    _api.check_in_list(['data'], xycoords=xycoords)
+                xyz = xy
+                xy = xy[:2]
+        except TypeError:
+            pass
+
+        xyztext = None
+        if xytext is not None:
+            try:
+                if len(xytext) == 3:
+                    # Only support a 3D text position when the text position is
+                    # itself in data coordinates.
+                    effective_textcoords = (
+                        xycoords if textcoords is None else textcoords
+                    )
+                    if effective_textcoords != 'data':
+                        _api.check_in_list(['data'], textcoords=effective_textcoords)
+                    xyztext = xytext
+                    xytext = xytext[:2]
+            except TypeError:
+                pass
+
+        a = super().annotate(
+            text, xy, xytext=xytext, xycoords=xycoords, textcoords=textcoords,
+            arrowprops=arrowprops, annotation_clip=annotation_clip, **kwargs)
+
+        if xyz is not None or xyztext is not None:
+            art3d.annotation_2d_to_3d(a, xyz, xyztext=xyztext, axlim_clip=axlim_clip)
+        elif axlim_clip:
+            _api.warn_external(
+                "The 'axlim_clip' parameter is ignored for 2D annotated "
+                "positions (xy must be a 3-tuple in 3D data coordinates)."
+            )
+        return a
+
     def plot(self, xs, ys, *args, zdir='z', axlim_clip=False, **kwargs):
         """
         Plot 2D or 3D data.
